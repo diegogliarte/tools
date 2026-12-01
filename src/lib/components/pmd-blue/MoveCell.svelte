@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import type { Move } from '$lib/data/pmd-blue/data';
-	import TypeBadge from '$lib/components/pokemon/TypeBadge.svelte';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import type { Move } from '#lib/data/pmd-blue/data.ts';
+	import TypeBadge from '#lib/components/pokemon/TypeBadge.svelte';
 
 	interface Props {
 		move: Move;

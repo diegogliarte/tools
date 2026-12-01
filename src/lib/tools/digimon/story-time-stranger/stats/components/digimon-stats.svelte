@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
 
-	import { loadDigimon } from '$lib/data/digimon-story-ts/data';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte.js';
-	import DigimonCell from '$lib/components/digimon-story-ts/DigimonCell.svelte';
-	import { getDigimonAttributeIcon, type Digimon } from '$lib/utils/digimon-story-ts.utils';
+	import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
+	import DigimonCell from '#lib/components/digimon-story-ts/DigimonCell.svelte';
+	import { getDigimonAttributeIcon, type Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
 
 	let digimon = $state<Digimon[]>([]);
 

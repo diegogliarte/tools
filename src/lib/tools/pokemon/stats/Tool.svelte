@@ -1,19 +1,19 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import PokemonCell from '$lib/components/pokemon-main-series/PokemonCell.svelte';
-	import MoveCell from '$lib/components/pokemon-main-series/MoveCell.svelte';
-	import PokemonTypesCell from '$lib/components/pokemon-main-series/PokemonTypesCell.svelte';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import PokemonCell from '#lib/components/pokemon-main-series/PokemonCell.svelte';
+	import MoveCell from '#lib/components/pokemon-main-series/MoveCell.svelte';
+	import PokemonTypesCell from '#lib/components/pokemon-main-series/PokemonTypesCell.svelte';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.ts';
 	import {
 		generationOptions,
 		loadGeneration,
 		type GenerationData,
 		type MainMove,
 		type MainPokemon
-	} from '$lib/data/pokemon-main-series/data';
+	} from '#lib/data/pokemon-main-series/data.ts';
 
 	let generation = $state('1'),
 		mode = $state<'pokemon' | 'moves'>('pokemon'),
@@ -125,8 +125,10 @@
 	<div class="flex gap-2">
 		<Button active={mode === 'pokemon'} onClick={() => (mode = 'pokemon')}>Pokémon</Button><Button
 			active={mode === 'moves'}
-			onClick={() => (mode = 'moves')}>Moves</Button
+			onClick={() => (mode = 'moves')}
 		>
+			Moves
+		</Button>
 	</div>
 </div>
 {#if !data}<p class="text-center opacity-60">Loading generation…</p>

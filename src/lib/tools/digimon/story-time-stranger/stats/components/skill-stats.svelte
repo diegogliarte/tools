@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 
-	import { loadSkills } from '$lib/data/digimon-story-ts/data';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte.js';
+	import { loadSkills } from '#lib/data/digimon-story-ts/data.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
 	import {
 		type Skill,
 		getSkillIcon,
@@ -12,8 +12,8 @@
 		parseSkillTarget,
 		type SkillTarget,
 		formatSkillTarget
-	} from '$lib/utils/digimon-story-ts.utils';
-	import { capitalize } from '$lib/utils/text.utils';
+	} from '#lib/utils/digimon-story-ts.utils.ts';
+	import { capitalize } from '#lib/utils/text.utils.ts';
 
 	let rawSkills = $state<Skill[]>([]);
 

@@ -1,4 +1,4 @@
-import type { SlayerAssignment, SlayerRequirement } from '$lib/data/osrs/slayer-tasks.types';
+import type { SlayerAssignment, SlayerRequirement } from '#lib/data/osrs/slayer-tasks.types.ts';
 
 export type SlayerProfile = {
 	levels: Record<string, number>;

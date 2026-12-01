@@ -2,19 +2,19 @@
 	import type { Snippet } from 'svelte';
 
 	// UI components
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import CheckboxInput from '$lib/components/ui/checkbox-input.svelte';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
-	import DataTable from '$lib/components/ui/data-table.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
-	import LineChart from '$lib/components/ui/line-chart.svelte';
-	import ProgressBar from '$lib/components/ui/progress-bar.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import TextArea from '$lib/components/ui/text-area.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import type { Column } from '$lib/components/ui/data-table.types';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
+	import DataTable from '#lib/components/ui/data-table.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
+	import LineChart from '#lib/components/ui/line-chart.svelte';
+	import ProgressBar from '#lib/components/ui/progress-bar.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import TextArea from '#lib/components/ui/text-area.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import type { Column } from '#lib/components/ui/data-table.types.ts';
 
 	// Demo state
 	let textValue = $state('');

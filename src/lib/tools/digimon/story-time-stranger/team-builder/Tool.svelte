@@ -1,9 +1,9 @@
 <script lang="ts">
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
-	import DigimonIcon from '$lib/components/digimon-story-ts/DigimonIcon.svelte';
-	import { tooltipAction } from '$lib/actions/tooltip';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
+	import DigimonIcon from '#lib/components/digimon-story-ts/DigimonIcon.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
 	import { onMount } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
 
@@ -15,10 +15,10 @@
 	import MdiLock from '~icons/mdi/lock';
 	import MdiLockOpenVariant from '~icons/mdi/lock-open-variant';
 
-	import { loadDigimon } from '$lib/data/digimon-story-ts/data';
-	import type { Digimon } from '$lib/utils/digimon-story-ts.utils';
-	import { getEvolutions, getPreEvolutions, indexDigimonById } from '$lib/utils/digimon-story-ts.utils';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
+	import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
+	import type { Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
+	import { getEvolutions, getPreEvolutions, indexDigimonById } from '#lib/utils/digimon-story-ts.utils.ts';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 
 	type Chain = {
 		ids: number[];

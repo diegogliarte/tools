@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TextInput from '$lib/components/ui/text-input.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
 
 	let text = $state('');
 	let caption = $state('');

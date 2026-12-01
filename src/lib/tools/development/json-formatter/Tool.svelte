@@ -1,5 +1,5 @@
 <script lang="ts">
-	import TextArea from '$lib/components/ui/text-area.svelte';
+	import TextArea from '#lib/components/ui/text-area.svelte';
 
 	let input = $state('');
 	let formatted = $state('');

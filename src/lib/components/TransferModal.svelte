@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Modal from '$lib/components/ui/modal.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
 	import { onMount } from 'svelte';
-	import { closeModal } from '$lib/states/modal.svelte';
-	import { showToast } from '$lib/utils/toast.utils';
-	import { createTransferVisualResolver, type EntityVisual } from '$lib/utils/transfer-visuals.utils';
+	import { closeModal } from '#lib/states/modal.svelte.ts';
+	import { showToast } from '#lib/utils/toast.utils.ts';
+	import { createTransferVisualResolver, type EntityVisual } from '#lib/utils/transfer-visuals.utils.ts';
 	import {
 		createTransferSnapshot,
 		diffTransferStorageDetailed,
@@ -15,7 +15,7 @@
 		type StorageItemDiff,
 		type TransferSnapshot,
 		type ValueChange
-	} from '$lib/utils/local-storage-transfer.utils';
+	} from '#lib/utils/local-storage-transfer.utils.ts';
 
 	let creating = $state(false);
 	let loading = $state(false);

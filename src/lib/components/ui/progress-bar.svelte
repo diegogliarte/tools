@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { clamp } from '$lib/utils/math.utils';
+	import { clamp } from '#lib/utils/math.utils.ts';
 
 	const COLOR_MAP = {
 		blue: 'text-blue-500',

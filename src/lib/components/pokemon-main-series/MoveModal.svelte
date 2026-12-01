@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Modal from '$lib/components/ui/modal.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import TypeBadge from '$lib/components/pokemon/TypeBadge.svelte';
-	import PokemonLearnerGrid from '$lib/components/pokemon/PokemonLearnerGrid.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import type { GenerationData, MainMove, MainPokemon } from '$lib/data/pokemon-main-series/data';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import TypeBadge from '#lib/components/pokemon/TypeBadge.svelte';
+	import PokemonLearnerGrid from '#lib/components/pokemon/PokemonLearnerGrid.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import type { GenerationData, MainMove, MainPokemon } from '#lib/data/pokemon-main-series/data.ts';
 	let { move, data, onClose }: { move: MainMove; data: GenerationData; onClose?: () => void } = $props();
 	let group = $state(data.versionGroups[0].value);
 	const moveKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -43,14 +43,14 @@
 		<div>Accuracy: <b>{move.accuracy == null ? '—' : `${move.accuracy}%`}</b></div>
 		<div>Target: <b>{move.target}</b></div>
 		{#if Object.keys(move.machines).length}<div class="sm:col-span-2">
-				TM/HM: <b
-					>{Object.entries(move.machines)
+				TM/HM: <b>
+					{Object.entries(move.machines)
 						.map(
 							([versionGroup, machine]) =>
 								`${data.versionGroups.find((entry) => entry.value === versionGroup)?.label ?? versionGroup}: ${machine}`
 						)
-						.join(' · ')}</b
-				>
+						.join(' · ')}
+				</b>
 			</div>{/if}
 	</div>
 	<p class="mb-4 text-sm opacity-70">{move.description}</p>

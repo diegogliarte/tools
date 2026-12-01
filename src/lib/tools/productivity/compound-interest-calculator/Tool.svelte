@@ -1,7 +1,7 @@
 <script lang="ts">
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import LineChart from '$lib/components/ui/line-chart.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import LineChart from '#lib/components/ui/line-chart.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
 
 	let principal = $state(1000);
 	let monthly = $state(100);

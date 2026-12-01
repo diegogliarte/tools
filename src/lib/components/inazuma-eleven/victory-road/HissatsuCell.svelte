@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import ElementBadge from '$lib/components/inazuma-eleven/ElementBadge.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import type { Hissatsu } from '$lib/utils/inazuma-eleven-vr.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import ElementBadge from '#lib/components/inazuma-eleven/ElementBadge.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import type { Hissatsu } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	let { hissatsu }: { hissatsu: Hissatsu } = $props();
 

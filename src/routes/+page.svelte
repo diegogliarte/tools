@@ -1,7 +1,7 @@
 <script lang="ts">
-	import ToolCategorySection from '$lib/components/ToolCategorySection.svelte';
-	import { toolsTree } from '$lib/core/tools-tree';
-	import { canonicalUrl, defaultOgImage, pageTitle, siteName } from '$lib/utils/seo.utils';
+	import ToolCategorySection from '#lib/components/ToolCategorySection.svelte';
+	import { toolsTree } from '#lib/core/tools-tree.ts';
+	import { canonicalUrl, defaultOgImage, pageTitle, siteName } from '#lib/utils/seo.utils.ts';
 
 	const canonical = canonicalUrl('/');
 	const title = pageTitle('Online Tools');

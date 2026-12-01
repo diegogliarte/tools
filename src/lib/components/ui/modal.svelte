@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import MdiClose from '~icons/mdi/close';
-	import { closeModal } from '$lib/states/modal.svelte';
+	import { closeModal } from '#lib/states/modal.svelte.ts';
 
 	interface Props {
 		title?: string;

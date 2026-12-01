@@ -1,6 +1,6 @@
 <script lang="ts">
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
 
 	type Command = {
 		label: string;

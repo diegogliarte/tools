@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { page } from '$app/state';
 
-	import Modal from '$lib/components/ui/modal.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import TextArea from '$lib/components/ui/text-area.svelte';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import { closeModal } from '$lib/states/modal.svelte';
-	import { showToast } from '$lib/utils/toast.utils';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import TextArea from '#lib/components/ui/text-area.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import { closeModal } from '#lib/states/modal.svelte.ts';
+	import { showToast } from '#lib/utils/toast.utils.ts';
 
 	let message = $state('');
 	let contact = $state('');

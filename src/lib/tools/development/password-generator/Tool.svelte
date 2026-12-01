@@ -1,7 +1,7 @@
 <script lang="ts">
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import CheckboxInput from '$lib/components/ui/checkbox-input.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
 	import MdiRefresh from '~icons/mdi/refresh';
 
 	let length = $state(16);

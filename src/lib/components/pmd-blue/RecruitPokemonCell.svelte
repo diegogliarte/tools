@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { getPokemonIcon, type Pokemon } from '$lib/utils/pmd-blue.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { getPokemonIcon, type Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 
 	interface Props {
 		pokemon: Pokemon;

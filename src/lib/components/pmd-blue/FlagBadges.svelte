@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { tooltipAction } from '$lib/actions/tooltip';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
 
 	export let flags: number[] = [];
 	export let map: Record<number, string> = {};

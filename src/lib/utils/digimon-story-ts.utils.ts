@@ -1,4 +1,4 @@
-import { toKebabCase } from '$lib/utils/text.utils';
+import { toKebabCase } from '#lib/utils/text.utils.ts';
 
 export interface DigimonBaseStats {
 	lv1: Record<string, number>;

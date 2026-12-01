@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import HissatsuCell from '$lib/components/inazuma-eleven/victory-road/HissatsuCell.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import HissatsuCell from '#lib/components/inazuma-eleven/victory-road/HissatsuCell.svelte';
 
-	import { loadHissatsu } from '$lib/data/inazuma-eleven-vr/data';
-	import { addMissingFilterOptions, sortNoneLast, unique } from '$lib/utils/filters.utils.svelte.js';
-	import type { Hissatsu } from '$lib/utils/inazuma-eleven-vr.utils';
+	import { loadHissatsu } from '#lib/data/inazuma-eleven-vr/data.ts';
+	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
+	import type { Hissatsu } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	let hissatsu = $state<Hissatsu[]>([]);
 

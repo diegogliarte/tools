@@ -1,5 +1,5 @@
 import type { Action } from 'svelte/action';
-import { clampStep } from '$lib/utils/math.utils';
+import { clampStep } from '#lib/utils/math.utils.ts';
 
 interface Params {
 	min?: number;

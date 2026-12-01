@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import { loadEmojiSearchItems, type EmojiSearchItem } from '$lib/data/emojis/emoji-search';
-	import { copy } from '$lib/utils/clipboard.utils';
-	import { messageToast } from '$lib/utils/toast.utils';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import { loadEmojiSearchItems, type EmojiSearchItem } from '#lib/data/emojis/emoji-search.ts';
+	import { copy } from '#lib/utils/clipboard.utils.ts';
+	import { messageToast } from '#lib/utils/toast.utils.ts';
 
 	const DEFAULT_LIMIT = 160;
 	const SEARCH_LIMIT = 200;

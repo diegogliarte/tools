@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { openModal } from '$lib/states/modal.svelte';
-	import { getPadzElementClass, getPadzMonsterIcon, type PadzMonster } from '$lib/utils/puzzle-and-dragons-z.utils';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { getPadzElementClass, getPadzMonsterIcon, type PadzMonster } from '#lib/utils/puzzle-and-dragons-z.utils.ts';
 
 	interface Props {
 		monster: PadzMonster;
@@ -13,7 +13,7 @@
 	async function open() {
 		if (!canOpenModal) return;
 
-		const { default: PadzMonsterModal } = await import('$lib/components/puzzle-and-dragons-z/PadzMonsterModal.svelte');
+		const { default: PadzMonsterModal } = await import('#lib/components/puzzle-and-dragons-z/PadzMonsterModal.svelte');
 
 		openModal(PadzMonsterModal, { monster });
 	}

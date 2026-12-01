@@ -1,6 +1,5 @@
-import { json } from '@sveltejs/kit';
-import { env as privateEnv } from '$env/dynamic/private';
-import { env as publicEnv } from '$env/dynamic/public';
+import { UMAMI_TOKEN } from '$app/env/private';
+import { PUBLIC_UMAMI_BASE_URL, PUBLIC_UMAMI_WEBSITE_ID } from '$app/env/public';
 import type { RequestHandler } from './$types';
 
 export const prerender = false;
@@ -14,9 +13,9 @@ type UmamiStats = {
 };
 
 export const GET: RequestHandler = async ({ fetch }) => {
-	const baseUrl = publicEnv.PUBLIC_UMAMI_BASE_URL;
-	const websiteId = publicEnv.PUBLIC_UMAMI_WEBSITE_ID;
-	const token = privateEnv.UMAMI_TOKEN;
+	const baseUrl = PUBLIC_UMAMI_BASE_URL;
+	const websiteId = PUBLIC_UMAMI_WEBSITE_ID;
+	const token = UMAMI_TOKEN;
 
 	if (!baseUrl || !websiteId || !token) {
 		return new Response(null, { status: 204 });
@@ -37,12 +36,12 @@ export const GET: RequestHandler = async ({ fetch }) => {
 	});
 
 	if (!response.ok) {
-		return json({ error: 'Failed to fetch Umami stats.' }, { status: response.status });
+		return Response.json({ error: 'Failed to fetch Umami stats.' }, { status: response.status });
 	}
 
 	const stats = (await response.json()) as UmamiStats;
 
-	return json(
+	return Response.json(
 		{
 			visits: stats.visits,
 			pageviews: stats.pageviews,

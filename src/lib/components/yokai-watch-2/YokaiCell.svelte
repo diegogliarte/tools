@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import type { Yokai } from '$lib/data/yokai-watch-2/data';
-	import { openModal } from '$lib/states/modal.svelte';
-	import { getYokaiRankClass, getYokaiTribeClass } from '$lib/utils/yokai-watch-2.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import type { Yokai } from '#lib/data/yokai-watch-2/data.ts';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { getYokaiRankClass, getYokaiTribeClass } from '#lib/utils/yokai-watch-2.utils.ts';
 
 	interface Props {
 		yokai: Yokai;
@@ -11,7 +11,7 @@
 	let { yokai }: Props = $props();
 
 	async function open() {
-		const { default: YokaiModal } = await import('$lib/components/yokai-watch-2/YokaiModal.svelte');
+		const { default: YokaiModal } = await import('#lib/components/yokai-watch-2/YokaiModal.svelte');
 		openModal(YokaiModal, { yokai });
 	}
 </script>

@@ -3,10 +3,10 @@
 	import { resolve } from '$app/paths';
 	import { tick } from 'svelte';
 
-	import Modal from '$lib/components/ui/modal.svelte';
-	import { closeModal } from '$lib/states/modal.svelte';
-	import { faviconUrl } from '$lib/utils/favicon.utils';
-	import { toolSearchIndex, type ToolSearchItem } from '$lib/core/tools-tree';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import { closeModal } from '#lib/states/modal.svelte.ts';
+	import { faviconUrl } from '#lib/utils/favicon.utils.ts';
+	import { toolSearchIndex, type ToolSearchItem } from '#lib/core/tools-tree.ts';
 
 	import MdiMagnify from '~icons/mdi/magnify';
 	import MdiKeyboardReturn from '~icons/mdi/keyboard-return';
@@ -71,7 +71,7 @@
 
 	async function selectTool(tool: ToolSearchItem) {
 		closeSearch();
-		await goto(resolve(tool.href as `/${string}/${string}`));
+		await goto(resolve(tool.href.slice(1) as `${string}/${string}`));
 	}
 
 	function handleKeydown(event: KeyboardEvent) {

@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { SvelteSet } from 'svelte/reactivity';
-	import Button from '$lib/components/ui/button.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
-	import { gameOptions, loadGeneration, type GenerationData } from '$lib/data/pokemon-main-series/data';
-	import { getPokemonTypeColor } from '$lib/utils/pokemon.utils';
+	import Button from '#lib/components/ui/button.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
+	import { gameOptions, loadGeneration, type GenerationData } from '#lib/data/pokemon-main-series/data.ts';
+	import { getPokemonTypeColor } from '#lib/utils/pokemon.utils.ts';
 	const _state = createLocalStorageState({ caught: {} as Record<string, Record<string, boolean>> });
 	let game = $state('red'),
 		view = $state<'all' | 'missing' | 'caught'>('all'),
@@ -55,8 +55,10 @@
 		<div class="flex gap-2">
 			<Button active={view === 'all'} onClick={() => (view = 'all')}>All</Button><Button
 				active={view === 'missing'}
-				onClick={() => (view = 'missing')}>Missing</Button
-			><Button active={view === 'caught'} onClick={() => (view = 'caught')}>Caught</Button>
+				onClick={() => (view = 'missing')}
+			>
+				Missing
+			</Button><Button active={view === 'caught'} onClick={() => (view = 'caught')}>Caught</Button>
 		</div>
 	</div>
 	<div><b class="text-accent">{count}</b> / {data?.pokemon.length ?? 0}</div>
@@ -73,8 +75,9 @@
 					? 'border-accent bg-accent-dark text-accent'
 					: 'border-text/15 hover:border-accent'} {available.has(entry.id) ? '' : 'opacity-15'}"
 				onclick={() => toggle(entry.id)}
-				><span class="h-16 w-16 {getPokemonTypeColor(entry.types[0])}"
-					><img src={entry.sprite} alt="" class="h-full w-full object-contain {owned ? '' : 'grayscale'}" /></span
-				><span class="max-w-full truncate">{entry.name}</span></button
-			>{/each}
+			>
+				<span class="h-16 w-16 {getPokemonTypeColor(entry.types[0])}">
+					<img src={entry.sprite} alt="" class="h-full w-full object-contain {owned ? '' : 'grayscale'}" />
+				</span><span class="max-w-full truncate">{entry.name}</span>
+			</button>{/each}
 	</div>{:else}<p class="text-center opacity-60">Loading game…</p>{/if}

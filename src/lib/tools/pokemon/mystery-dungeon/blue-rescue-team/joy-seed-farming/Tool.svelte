@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import PokemonIcon from '$lib/components/pmd-blue/PokemonIcon.svelte';
-	import { loadPokemons } from '$lib/data/pmd-blue/data';
-	import type { Pokemon } from '$lib/utils/pmd-blue.utils';
+	import PokemonIcon from '#lib/components/pmd-blue/PokemonIcon.svelte';
+	import { loadPokemons } from '#lib/data/pmd-blue/data.ts';
+	import type { Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 
 	let pokemons = $state<Pokemon[]>([]);
 	const pokemonByName = $derived(new Map(pokemons.map((p) => [p.name, p])));
@@ -471,9 +471,9 @@
 				{#each floor.tokens as t, i (i)}
 					{#if t.type === 'move'}
 						<span class={t.run ? 'font-bold text-accent ' : ''}>
-							<span class="text-xl">{t.dir}</span><span class="text-lg"
-								>{t.count && t.count > 1 ? `${t.count}` : ''}</span
-							>
+							<span class="text-xl">{t.dir}</span><span class="text-lg">
+								{t.count && t.count > 1 ? `${t.count}` : ''}
+							</span>
 						</span>
 					{:else if t.type === 'pickup'}
 						<span>[{t.text}]</span>

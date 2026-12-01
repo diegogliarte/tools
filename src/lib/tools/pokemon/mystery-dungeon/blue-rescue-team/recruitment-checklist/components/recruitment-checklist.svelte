@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { SvelteMap, SvelteSet } from 'svelte/reactivity';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 
-	import { buildEvolvesFromMap, computeRecruitRate, type Pokemon } from '$lib/utils/pmd-blue.utils';
-	import RecruitPokemonCell from '$lib/components/pmd-blue/RecruitPokemonCell.svelte';
-	import RecruitPokemonStatusCell from '$lib/components/pmd-blue/RecruitPokemonStatusCell.svelte';
+	import { buildEvolvesFromMap, computeRecruitRate, type Pokemon } from '#lib/utils/pmd-blue.utils.ts';
+	import RecruitPokemonCell from '#lib/components/pmd-blue/RecruitPokemonCell.svelte';
+	import RecruitPokemonStatusCell from '#lib/components/pmd-blue/RecruitPokemonStatusCell.svelte';
 
 	type ProgressStatus = 'Have' | 'Ready' | 'Pre-evo' | '—';
 	type RecruitRow = Pokemon & {

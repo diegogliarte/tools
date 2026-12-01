@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 
-	import { loadMoveFlags, loadMoves, type Move, type MoveFlags } from '$lib/data/pmd-blue/data';
+	import { loadMoveFlags, loadMoves, type Move, type MoveFlags } from '#lib/data/pmd-blue/data.ts';
 
-	import { addMissingFilterOptions, sortNoneLast, unique } from '$lib/utils/filters.utils.svelte.js';
-	import MoveCell from '$lib/components/pmd-blue/MoveCell.svelte';
-	import FlagBadges from '$lib/components/pmd-blue/FlagBadges.svelte';
+	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
+	import MoveCell from '#lib/components/pmd-blue/MoveCell.svelte';
+	import FlagBadges from '#lib/components/pmd-blue/FlagBadges.svelte';
 
 	type MoveRow = Move & {
 		hitModeDisplay: string;

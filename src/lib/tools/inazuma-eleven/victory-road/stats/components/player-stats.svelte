@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 
-	import { loadPlayers } from '$lib/data/inazuma-eleven-vr/data';
-	import PlayerCell from '$lib/components/inazuma-eleven-vr/PlayerCell.svelte';
-	import { addMissingFilterOptions, sortNoneLast, unique } from '$lib/utils/filters.utils.svelte.js';
-	import { calculateATDFStats, type Player } from '$lib/utils/inazuma-eleven-vr.utils';
+	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
+	import PlayerCell from '#lib/components/inazuma-eleven-vr/PlayerCell.svelte';
+	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
+	import { calculateATDFStats, type Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	let rawPlayers = $state<Player[]>([]);
 

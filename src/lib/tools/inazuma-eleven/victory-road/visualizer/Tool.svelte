@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import PlayerIcon from '$lib/components/inazuma-eleven-vr/PlayerIcon.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import { loadPlayers } from '$lib/data/inazuma-eleven-vr/data';
-	import { sortNoneLast, unique } from '$lib/utils/filters.utils.svelte.js';
-	import type { Player } from '$lib/utils/inazuma-eleven-vr.utils';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import PlayerIcon from '#lib/components/inazuma-eleven-vr/PlayerIcon.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
+	import { sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
+	import type { Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	let search = $state('');
 	let players = $state<Player[]>([]);

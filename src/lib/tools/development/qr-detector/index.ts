@@ -1,4 +1,4 @@
-import type { ToolDefinition } from '$lib/tools/types';
+import type { ToolDefinition } from '#lib/tools/types.ts';
 
 export const tool: ToolDefinition = {
 	title: 'QR Scanner',

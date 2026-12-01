@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import { getPlayerElementClass, type Player } from '$lib/utils/inazuma-eleven-vr.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { getPlayerElementClass, type Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	const positionColor = {
 		GK: 'bg-yellow-900',
@@ -18,7 +18,7 @@
 	let { player }: Props = $props();
 
 	async function open() {
-		const { default: PlayerModal } = await import('$lib/components/inazuma-eleven-vr/PlayerModal.svelte');
+		const { default: PlayerModal } = await import('#lib/components/inazuma-eleven-vr/PlayerModal.svelte');
 		openModal(PlayerModal, { player });
 	}
 </script>

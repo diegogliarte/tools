@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import { loadSuikoden1Stats, type SuikodenCharacter } from '$lib/data/suikoden/suikoden-1/data';
-	import { suikoden1UniteAttacks, type SuikodenUniteAttack } from '$lib/data/suikoden/suikoden-1/unite-attacks';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import { loadSuikoden1Stats, type SuikodenCharacter } from '#lib/data/suikoden/suikoden-1/data.ts';
+	import { suikoden1UniteAttacks, type SuikodenUniteAttack } from '#lib/data/suikoden/suikoden-1/unite-attacks.ts';
 	import MembersCell from './components/members-cell.svelte';
 
 	type UniteRow = SuikodenUniteAttack & { memberCharacters: SuikodenCharacter[] };

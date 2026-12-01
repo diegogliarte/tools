@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { clampAction } from '$lib/actions/clamp';
-	import { clampStep } from '$lib/utils/math.utils';
+	import { clampAction } from '#lib/actions/clamp.ts';
+	import { clampStep } from '#lib/utils/math.utils.ts';
 	import MdiChevronUp from '~icons/mdi/chevron-up';
 	import MdiChevronDown from '~icons/mdi/chevron-down';
 

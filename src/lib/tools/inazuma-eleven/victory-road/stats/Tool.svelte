@@ -4,7 +4,7 @@
 	import HissatsuStats from './components/hissatsu-stats.svelte';
 	import EquipmentStats from './components/equipment-stats.svelte';
 	import EquipmentTiers from './components/equipment-tiers.svelte';
-	import Button from '$lib/components/ui/button.svelte';
+	import Button from '#lib/components/ui/button.svelte';
 
 	let displayMode = $state<'player-stats' | 'player-tiers' | 'hissatsu-stats' | 'equipment-stats' | 'equipment-tiers'>(
 		'player-stats'

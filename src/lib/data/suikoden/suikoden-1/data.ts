@@ -1,4 +1,4 @@
-import { createJsonLoader } from '$lib/data/json-loader';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
 import charactersUrl from './characters.json?url';
 
 export const statKeys = ['hp', 'power', 'skill', 'defense', 'speed', 'magic', 'luck'] as const;

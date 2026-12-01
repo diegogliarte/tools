@@ -10,16 +10,16 @@
 	import MdiMessageTextOutline from '~icons/mdi/message-text-outline';
 	import MdiSteam from '~icons/mdi/steam';
 	import MdiSwapHorizontal from '~icons/mdi/swap-horizontal';
-	import SteamModal from '$lib/components/SteamModal.svelte';
+	import SteamModal from '#lib/components/SteamModal.svelte';
 	import MdiMagnify from '~icons/mdi/magnify';
-	import ToolSearchModal from '$lib/components/ToolSearchModal.svelte';
-	import UmamiViews from '$lib/components/UmamiViews.svelte';
-	import FeedbackModal from '$lib/components/FeedbackModal.svelte';
-	import TransferModal from '$lib/components/TransferModal.svelte';
+	import ToolSearchModal from '#lib/components/ToolSearchModal.svelte';
+	import UmamiViews from '#lib/components/UmamiViews.svelte';
+	import FeedbackModal from '#lib/components/FeedbackModal.svelte';
+	import TransferModal from '#lib/components/TransferModal.svelte';
 
-	import { tooltipAction } from '$lib/actions/tooltip';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
+	import { openModal } from '#lib/states/modal.svelte.ts';
 
 	type IconComponent = Component;
 

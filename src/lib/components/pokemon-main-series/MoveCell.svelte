@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import TypeBadge from '$lib/components/pokemon/TypeBadge.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import type { GenerationData, MainMove } from '$lib/data/pokemon-main-series/data';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import TypeBadge from '#lib/components/pokemon/TypeBadge.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import type { GenerationData, MainMove } from '#lib/data/pokemon-main-series/data.ts';
 	let { move, data }: { move: MainMove; data: GenerationData } = $props();
 	async function open() {
 		const { default: MoveModal } = await import('./MoveModal.svelte');

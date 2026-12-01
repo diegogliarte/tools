@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { SvelteMap, SvelteSet } from 'svelte/reactivity';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import PokemonIcon from '$lib/components/pmd-blue/PokemonIcon.svelte';
-	import { loadPmdCoreData, type Ability, type Move, type PokemonMoves } from '$lib/data/pmd-blue/data';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import PokemonIcon from '#lib/components/pmd-blue/PokemonIcon.svelte';
+	import { loadPmdCoreData, type Ability, type Move, type PokemonMoves } from '#lib/data/pmd-blue/data.ts';
 	import {
 		type Pokemon,
 		computeStatAtLevel,
 		buildEvolutionPaths,
 		buildEvolvesFromMap,
 		getPokemonIcon
-	} from '$lib/utils/pmd-blue.utils';
-	import { openModal } from '$lib/states/modal.svelte';
+	} from '#lib/utils/pmd-blue.utils.ts';
+	import { openModal } from '#lib/states/modal.svelte.ts';
 
 	interface Props {
 		pokemon: Pokemon;
@@ -216,7 +216,7 @@
 	async function openMove(move?: Move) {
 		if (!move) return;
 
-		const { default: MoveModal } = await import('$lib/components/pmd-blue/MoveModal.svelte');
+		const { default: MoveModal } = await import('#lib/components/pmd-blue/MoveModal.svelte');
 		openModal(MoveModal, { move });
 	}
 </script>

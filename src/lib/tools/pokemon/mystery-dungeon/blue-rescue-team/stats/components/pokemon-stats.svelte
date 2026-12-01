@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import { loadPokemons } from '$lib/data/pmd-blue/data';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import { loadPokemons } from '#lib/data/pmd-blue/data.ts';
 
-	import { type Pokemon, computeLevel100Stats } from '$lib/utils/pmd-blue.utils';
-	import PokemonCell from '$lib/components/pmd-blue/PokemonCell.svelte';
+	import { type Pokemon, computeLevel100Stats } from '#lib/utils/pmd-blue.utils.ts';
+	import PokemonCell from '#lib/components/pmd-blue/PokemonCell.svelte';
 
 	let pokemons = $state<Pokemon[]>([]);
 

@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import DigimonIcon from '$lib/components/digimon-story-ts/DigimonIcon.svelte';
-	import { tooltipAction } from '$lib/actions/tooltip';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import DigimonIcon from '#lib/components/digimon-story-ts/DigimonIcon.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
 
 	import MdiChevronRight from '~icons/mdi/chevron-right';
 	import MdiClose from '~icons/mdi/close';
 
-	import { loadDigimon } from '$lib/data/digimon-story-ts/data';
-	import type { Digimon } from '$lib/utils/digimon-story-ts.utils';
-	import { indexDigimonById } from '$lib/utils/digimon-story-ts.utils';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte.js';
+	import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
+	import type { Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
+	import { indexDigimonById } from '#lib/utils/digimon-story-ts.utils.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
 
 	/* ---------------- data ---------------- */
 

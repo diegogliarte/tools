@@ -1,5 +1,5 @@
 <script lang="ts">
-	import ProgressBar from '$lib/components/ui/progress-bar.svelte';
+	import ProgressBar from '#lib/components/ui/progress-bar.svelte';
 
 	const year = new Date().getFullYear();
 	const today = new Date();

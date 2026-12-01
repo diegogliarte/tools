@@ -1,4 +1,4 @@
-import { createJsonLoader } from '$lib/data/json-loader';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
 import buildingMaterialsUrl from './building-materials.json?url';
 import materialSpotsUrl from './material-spots.json?url';
 import materialsUrl from './materials.json?url';

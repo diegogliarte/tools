@@ -1,5 +1,5 @@
-import { flatTools } from '$lib/core/tools-tree';
-import { siteUrl } from '$lib/utils/seo.utils';
+import { flatTools } from '#lib/core/tools-tree.ts';
+import { siteUrl } from '#lib/utils/seo.utils.ts';
 
 import type { RequestHandler } from './$types';
 

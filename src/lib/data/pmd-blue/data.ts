@@ -1,5 +1,5 @@
-import { createJsonLoader } from '$lib/data/json-loader';
-import type { Pokemon } from '$lib/utils/pmd-blue.utils';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
+import type { Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 
 import abilitiesUrl from './abilities.json?url';
 import moveFlagsUrl from './move-flags.json?url';

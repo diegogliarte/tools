@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { findTool, flatTools } from '$lib/core/tools-tree';
+import { findTool, flatTools } from '#lib/core/tools-tree.ts';
 
 import type { EntryGenerator, PageLoad } from './$types';
 
@@ -20,9 +20,7 @@ export const load: PageLoad = ({ params }) => {
 	const tool = findTool(categoryPath, toolSlug);
 
 	if (!tool) {
-		error(404, {
-			message: 'Tool not found'
-		});
+		error(404, 'Tool not found');
 	}
 
 	return {

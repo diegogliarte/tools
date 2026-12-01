@@ -1,6 +1,6 @@
 <script lang="ts">
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import ProgressBar from '$lib/components/ui/progress-bar.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import ProgressBar from '#lib/components/ui/progress-bar.svelte';
 
 	let height: number | null = $state(null);
 	let weight: number | null = $state(null);

@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import FavouriteFoodCell from '$lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import { loadBaffleBoards, type BaffleBoard, type Yokai, type YokaiMove } from '$lib/data/yokai-watch-2/data';
-	import { getYokaiRankClass, getYokaiTribeClass } from '$lib/utils/yokai-watch-2.utils';
+	import FavouriteFoodCell from '#lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import { loadBaffleBoards, type BaffleBoard, type Yokai, type YokaiMove } from '#lib/data/yokai-watch-2/data.ts';
+	import { getYokaiRankClass, getYokaiTribeClass } from '#lib/utils/yokai-watch-2.utils.ts';
 
 	interface Props {
 		yokai: Yokai;

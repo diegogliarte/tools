@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import FavouriteFoodCell from '$lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
-	import QuizCluesCell from '$lib/components/yokai-watch-2/QuizCluesCell.svelte';
-	import TextLinesCell from '$lib/components/yokai-watch-2/TextLinesCell.svelte';
-	import YokaiCell from '$lib/components/yokai-watch-2/YokaiCell.svelte';
-	import { loadYokaiWatch2Data, type BaffleBoard, type Yokai } from '$lib/data/yokai-watch-2/data';
-	import { getYokaiSearchText } from '$lib/utils/yokai-watch-2.utils';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FavouriteFoodCell from '#lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
+	import QuizCluesCell from '#lib/components/yokai-watch-2/QuizCluesCell.svelte';
+	import TextLinesCell from '#lib/components/yokai-watch-2/TextLinesCell.svelte';
+	import YokaiCell from '#lib/components/yokai-watch-2/YokaiCell.svelte';
+	import { loadYokaiWatch2Data, type BaffleBoard, type Yokai } from '#lib/data/yokai-watch-2/data.ts';
+	import { getYokaiSearchText } from '#lib/utils/yokai-watch-2.utils.ts';
 
 	type BaffleBoardRow = BaffleBoard & {
 		yokai: Yokai;

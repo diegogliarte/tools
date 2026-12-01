@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getFavouriteFoodIcon } from '$lib/utils/yokai-watch-2.utils';
+	import { getFavouriteFoodIcon } from '#lib/utils/yokai-watch-2.utils.ts';
 
 	interface Props {
 		food: string;

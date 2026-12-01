@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import PokemonIcon from '$lib/components/pmd-blue/PokemonIcon.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import PokemonIcon from '#lib/components/pmd-blue/PokemonIcon.svelte';
 
-	import { loadPmdCoreData, type Ability, type Move, type PokemonMoves } from '$lib/data/pmd-blue/data';
+	import { loadPmdCoreData, type Ability, type Move, type PokemonMoves } from '#lib/data/pmd-blue/data.ts';
 
-	import type { Pokemon } from '$lib/utils/pmd-blue.utils';
+	import type { Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 
 	type Option = {
 		value: string;

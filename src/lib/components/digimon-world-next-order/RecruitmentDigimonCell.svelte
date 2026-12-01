@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { getDigimonIcon, type Digimon } from '$lib/utils/digimon-story-ts.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { getDigimonIcon, type Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
 
 	interface Props {
 		name: string;

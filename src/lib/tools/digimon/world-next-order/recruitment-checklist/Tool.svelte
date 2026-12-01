@@ -1,24 +1,16 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import { loadDigimon } from '$lib/data/digimon-story-ts/data';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
-	import recruitmentData from '$lib/data/digimon-world-next-order/recruitment.json';
-	import type { Digimon } from '$lib/utils/digimon-story-ts.utils';
-	import RecruitmentDigimonCell from '$lib/components/digimon-world-next-order/RecruitmentDigimonCell.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
+	import recruitmentData from '#lib/data/digimon-world-next-order/recruitment.json';
+	import type { Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
+	import RecruitmentDigimonCell from '#lib/components/digimon-world-next-order/RecruitmentDigimonCell.svelte';
 
 	type Facility =
-		| 'dojo'
-		| 'colosseum'
-		| 'lab'
-		| 'itemShop'
-		| 'fields'
-		| 'sender'
-		| 'restaurant'
-		| 'hospital'
-		| 'warehouse';
+		'dojo' | 'colosseum' | 'lab' | 'itemShop' | 'fields' | 'sender' | 'restaurant' | 'hospital' | 'warehouse';
 
 	type Method =
 		| { t: 'battle'; lv?: number; text?: string }

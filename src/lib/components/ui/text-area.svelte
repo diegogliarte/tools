@@ -51,7 +51,6 @@
 				font-mono
 				text-xs text-wrap
 				whitespace-pre outline-none
-			"
-		></textarea>
+			"></textarea>
 	</div>
 </div>

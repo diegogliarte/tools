@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { canonicalUrl, siteName, toolOgImageUrl, toolPageDescription, toolPageTitle } from '$lib/utils/seo.utils';
-	import { faviconType, faviconUrl } from '$lib/utils/favicon.utils';
+	import { canonicalUrl, siteName, toolOgImageUrl, toolPageDescription, toolPageTitle } from '#lib/utils/seo.utils.ts';
+	import { faviconType, faviconUrl } from '#lib/utils/favicon.utils.ts';
 
 	let { data } = $props();
 

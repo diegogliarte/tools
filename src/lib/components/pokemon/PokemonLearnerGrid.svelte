@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getPokemonTypeColor } from '$lib/utils/pokemon.utils';
+	import { getPokemonTypeColor } from '#lib/utils/pokemon.utils.ts';
 	type Learner = { id: string | number; name: string; image: string; primaryType?: string };
 	let { learners, onSelect }: { learners: Learner[]; onSelect?: (learner: Learner) => void } = $props();
 </script>
@@ -16,8 +16,9 @@
 				class="h-12 w-12 shrink-0 border border-text/35 {learner.primaryType
 					? getPokemonTypeColor(learner.primaryType)
 					: 'bg-accent-dark'}"
-				><img src={learner.image} alt="" class="h-full w-full object-contain [image-rendering:pixelated]" /></span
 			>
+				<img src={learner.image} alt="" class="h-full w-full object-contain [image-rendering:pixelated]" />
+			</span>
 			<span>{learner.name}</span>
 		</button>
 	{/each}

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Pokemon } from '$lib/utils/pmd-blue.utils';
+	import type { Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 
 	interface Props {
 		pokemons: Pokemon[];

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { loadEquipment, type EquipmentItem } from '$lib/data/inazuma-eleven-vr/data';
+	import { loadEquipment, type EquipmentItem } from '#lib/data/inazuma-eleven-vr/data.ts';
 
 	const gearTypes = ['Boots', 'Pendants', 'Bracelets', 'Misc'] as const;
 	type GearType = (typeof gearTypes)[number];

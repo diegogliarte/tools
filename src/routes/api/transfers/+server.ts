@@ -1,7 +1,6 @@
-import { json } from '@sveltejs/kit';
 import { randomBytes } from 'node:crypto';
-import { getTransferStore } from '$lib/server/transfers';
-import { isTransferableStorageKey } from '$lib/utils/local-storage-transfer.utils';
+import { getTransferStore } from '#lib/server/transfers.ts';
+import { isTransferableStorageKey } from '#lib/utils/local-storage-transfer.utils.ts';
 import type { RequestHandler } from './$types';
 
 export const prerender = false;
@@ -50,11 +49,11 @@ export const POST: RequestHandler = async ({ request }) => {
 	const snapshot = normalizeSnapshot(payload);
 
 	if (!snapshot) {
-		return json({ error: 'No transferable data found.' }, { status: 400 });
+		return Response.json({ error: 'No transferable data found.' }, { status: 400 });
 	}
 
 	if (new TextEncoder().encode(JSON.stringify(snapshot)).length > MAX_PAYLOAD_BYTES) {
-		return json({ error: 'Transfer data is too large.' }, { status: 413 });
+		return Response.json({ error: 'Transfer data is too large.' }, { status: 413 });
 	}
 
 	const store = getTransferStore();
@@ -67,10 +66,10 @@ export const POST: RequestHandler = async ({ request }) => {
 	});
 
 	if (!result.modified) {
-		return json({ error: 'Transfer code collision. Try again.' }, { status: 409 });
+		return Response.json({ error: 'Transfer code collision. Try again.' }, { status: 409 });
 	}
 
-	return json({
+	return Response.json({
 		code,
 		expiresAt: snapshot.expiresAt
 	});

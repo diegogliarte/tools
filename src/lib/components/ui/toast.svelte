@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition';
-	import { toastState, removeToast, resetToastTimer, type ToastItem } from '$lib/utils/toast.utils';
+	import { toastState, removeToast, resetToastTimer, type ToastItem } from '#lib/utils/toast.utils.ts';
 
 	const typeClass = {
 		success: 'border-green-500/70 text-green-300',

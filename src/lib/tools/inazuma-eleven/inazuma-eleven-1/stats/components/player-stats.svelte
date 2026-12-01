@@ -1,9 +1,9 @@
 <script lang="ts">
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import PlayerCell from '$lib/components/inazuma-eleven/inazuma-eleven-1/PlayerCell.svelte';
-	import { addMissingFilterOptions, sortNoneLast, unique } from '$lib/utils/filters.utils.svelte.js';
-	import type { Player } from '$lib/utils/inazuma-eleven-1.utils';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import PlayerCell from '#lib/components/inazuma-eleven/inazuma-eleven-1/PlayerCell.svelte';
+	import { addMissingFilterOptions, sortNoneLast, unique } from '#lib/utils/filters.utils.svelte.js';
+	import type { Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 	type Row = Player & Player['stats'];
 	let { players }: { players: Player[] } = $props();

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte.js';
-	import type { Equipment } from '$lib/utils/inazuma-eleven-1.utils';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
+	import type { Equipment } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 	let { equipment }: { equipment: Equipment[] } = $props();
 

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import PadzMonsterIcon from '$lib/components/puzzle-and-dragons-z/PadzMonsterIcon.svelte';
-	import { loadPadzMonsters } from '$lib/data/puzzle-and-dragons-z/data';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import PadzMonsterIcon from '#lib/components/puzzle-and-dragons-z/PadzMonsterIcon.svelte';
+	import { loadPadzMonsters } from '#lib/data/puzzle-and-dragons-z/data.ts';
 	import {
 		formatPadzNumber,
 		formatPadzSkillCategory,
@@ -10,7 +10,7 @@
 		padzSkillMatchesRef,
 		type PadzMonster,
 		type PadzSkill
-	} from '$lib/utils/puzzle-and-dragons-z.utils';
+	} from '#lib/utils/puzzle-and-dragons-z.utils.ts';
 
 	interface Props {
 		skill: PadzSkill;

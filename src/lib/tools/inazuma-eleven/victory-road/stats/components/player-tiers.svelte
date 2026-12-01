@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import PlayerIcon from '$lib/components/inazuma-eleven-vr/PlayerIcon.svelte';
-	import type { Player } from '$lib/utils/inazuma-eleven-vr.utils';
+	import PlayerIcon from '#lib/components/inazuma-eleven-vr/PlayerIcon.svelte';
+	import type { Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
-	import { computeRoleTiers } from '$lib/utils/inazuma-eleven-vr.utils';
-	import { loadPlayers } from '$lib/data/inazuma-eleven-vr/data';
+	import { computeRoleTiers } from '#lib/utils/inazuma-eleven-vr.utils.ts';
+	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
 
 	const ROLES = ['FW', 'MF', 'DF', 'GK'] as const;
 

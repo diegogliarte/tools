@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { labelGroups } from '$lib/states/label-groups.svelte.js';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
+	import { labelGroups } from '#lib/states/label-groups.svelte.js';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
 
 	interface Props {
 		label?: string;

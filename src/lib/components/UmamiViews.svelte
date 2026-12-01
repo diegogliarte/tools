@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { env } from '$env/dynamic/public';
+	import { PUBLIC_UMAMI_BASE_URL, PUBLIC_UMAMI_WEBSITE_ID } from '$app/env/public';
 
 	type AnalyticsResponse = {
 		visits: number;
@@ -11,8 +11,8 @@
 
 	let stats: AnalyticsResponse | null = null;
 	let failed = false;
-	const baseUrl = env.PUBLIC_UMAMI_BASE_URL;
-	const websiteId = env.PUBLIC_UMAMI_WEBSITE_ID;
+	const baseUrl = PUBLIC_UMAMI_BASE_URL;
+	const websiteId = PUBLIC_UMAMI_WEBSITE_ID;
 	const enabled = baseUrl && websiteId;
 
 	onMount(async () => {
@@ -20,6 +20,7 @@
 
 		try {
 			const response = await fetch('/api/umami-views');
+			if (response.status === 204) return;
 
 			if (!response.ok) {
 				throw new Error('Failed to load analytics');

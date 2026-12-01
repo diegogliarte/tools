@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ElementBadge from '$lib/components/inazuma-eleven/ElementBadge.svelte';
-	import type { Hissatsu } from '$lib/utils/inazuma-eleven-vr.utils';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ElementBadge from '#lib/components/inazuma-eleven/ElementBadge.svelte';
+	import type { Hissatsu } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	let { hissatsu, onClose }: { hissatsu: Hissatsu; onClose?: () => void } = $props();
 	const shops = $derived([hissatsu['Shop 1'], hissatsu['Shop 2']].filter(Boolean));

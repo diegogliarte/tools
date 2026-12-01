@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { tooltipAction } from '$lib/actions/tooltip';
-	import { openModal } from '$lib/states/modal.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
+	import { openModal } from '#lib/states/modal.svelte.ts';
 
-	import { type Digimon, getDigimonIcon } from '$lib/utils/digimon-story-ts.utils';
-	import { toKebabCase } from '$lib/utils/text.utils';
+	import { type Digimon, getDigimonIcon } from '#lib/utils/digimon-story-ts.utils.ts';
+	import { toKebabCase } from '#lib/utils/text.utils.ts';
 
 	interface Props {
 		digimon: Digimon;
@@ -18,7 +18,7 @@
 	async function open() {
 		if (!canOpenModal) return;
 
-		const { default: DigimonModal } = await import('$lib/components/digimon-story-ts/DigimonModal.svelte');
+		const { default: DigimonModal } = await import('#lib/components/digimon-story-ts/DigimonModal.svelte');
 		openModal(DigimonModal, { digimon });
 	}
 

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { ToolCategory } from '$lib/tools/types';
+	import type { ToolCategory } from '#lib/tools/types.ts';
 	import { resolve } from '$app/paths';
-	import { faviconUrl } from '$lib/utils/favicon.utils';
+	import { faviconUrl } from '#lib/utils/favicon.utils.ts';
 
 	export let category: ToolCategory;
 	export let parentPath: string = '';
@@ -24,7 +24,7 @@
 		<div class="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
 			{#each category.tools as tool (tool)}
 				<a
-					href={resolve(tool.href as `/${string}/${string}`)}
+					href={resolve(tool.href.slice(1) as `${string}/${string}`)}
 					class="
 					border px-2 py-1
 					transition-colors hover:border-accent

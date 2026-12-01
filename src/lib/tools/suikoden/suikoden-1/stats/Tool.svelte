@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
 	import CharacterCell from './components/character-cell.svelte';
 	import RuneCell from './components/rune-cell.svelte';
 	import {
@@ -12,7 +12,7 @@
 		type SuikodenCharacter,
 		type SuikodenStatKey,
 		type SuikodenStatsData
-	} from '$lib/data/suikoden/suikoden-1/data';
+	} from '#lib/data/suikoden/suikoden-1/data.ts';
 
 	const labels: Record<SuikodenStatKey, string> = {
 		hp: 'HP',

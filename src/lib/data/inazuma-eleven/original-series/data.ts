@@ -1,5 +1,5 @@
-import { createJsonLoader } from '$lib/data/json-loader';
-import type { Equipment, Move, Player } from '$lib/utils/inazuma-eleven-1.utils';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
+import type { Equipment, Move, Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 import ie1Equipment from '../inazuma-eleven-1/equipment.json?url';
 import ie1Moves from '../inazuma-eleven-1/moves.json?url';

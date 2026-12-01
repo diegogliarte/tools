@@ -1,5 +1,5 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button.svelte';
+	import Button from '#lib/components/ui/button.svelte';
 	import MonsterStats from './components/monster-stats.svelte';
 	import SkillStats from './components/skill-stats.svelte';
 

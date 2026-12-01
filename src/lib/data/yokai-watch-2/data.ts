@@ -1,4 +1,4 @@
-import { createJsonLoader } from '$lib/data/json-loader';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
 
 import baffleBoardsUrl from './baffle-boards.json?url';
 import yokaisUrl from './yokais.json?url';

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
 
 	let message = $state('Hello Gielinor!');
 	let colour = $state('');

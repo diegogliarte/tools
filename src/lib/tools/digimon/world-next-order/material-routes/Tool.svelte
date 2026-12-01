@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import CheckboxInput from '$lib/components/ui/checkbox-input.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import { tooltipAction } from '$lib/actions/tooltip';
+	import Button from '#lib/components/ui/button.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
 	import {
 		loadMaterialSpots,
 		loadSuggestedMaterialRoutes,
@@ -14,7 +14,7 @@
 		type MaterialSpot,
 		type MaterialType,
 		type SuggestedMaterialRoute
-	} from '$lib/data/digimon-world-next-order/data';
+	} from '#lib/data/digimon-world-next-order/data.ts';
 	import { SvelteMap } from 'svelte/reactivity';
 
 	let areas = $state<MaterialArea[]>([]);

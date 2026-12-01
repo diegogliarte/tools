@@ -1,7 +1,7 @@
 <script lang="ts">
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import TypeBadge from '$lib/components/pokemon/TypeBadge.svelte';
-	import chart from '$lib/data/pokemon-red-blue-yellow/type-chart.json';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import TypeBadge from '#lib/components/pokemon/TypeBadge.svelte';
+	import chart from '#lib/data/pokemon-red-blue-yellow/type-chart.json';
 
 	let generation = $state('1');
 	let hoveredRow = $state<string | null>(null);
@@ -37,27 +37,28 @@
 	}}
 >
 	<table class="mx-auto w-max table-fixed border-collapse text-center text-sm">
-		<thead
-			><tr>
+		<thead>
+			<tr>
 				<th class="sticky left-0 z-20 h-12 w-12 bg-bg p-0"></th>
 				{#each activeChart.types as type (type)}
 					<th
 						class="h-12 w-12 p-0 transition {hoveredColumn === type ? 'bg-accent-dark' : ''}"
 						onmouseenter={() => (hoveredColumn = type)}
-						><TypeBadge {type} short highlight={hoveredColumn === type} /></th
 					>
+						<TypeBadge {type} short highlight={hoveredColumn === type} />
+					</th>
 				{/each}
-			</tr></thead
-		>
+			</tr>
+		</thead>
 		<tbody>
 			{#each activeChart.types as attack (attack)}
 				<tr
 					class="transition {hoveredRow === attack ? 'bg-accent-dark/60' : ''}"
 					onmouseenter={() => (hoveredRow = attack)}
 				>
-					<th class="sticky left-0 z-10 h-12 w-12 bg-bg p-0"
-						><TypeBadge type={attack} short highlight={hoveredRow === attack} /></th
-					>
+					<th class="sticky left-0 z-10 h-12 w-12 bg-bg p-0">
+						<TypeBadge type={attack} short highlight={hoveredRow === attack} />
+					</th>
 					{#each activeChart.types as defense (defense)}
 						{@const value = multiplier(attack, defense)}
 						<td
@@ -65,8 +66,10 @@
 							defense
 								? 'bg-accent-dark'
 								: ''} {value === 2 ? 'bg-green-800' : value === 0.5 ? 'bg-red-900' : value === 0 ? 'bg-black/60' : ''}"
-							onmouseenter={() => (hoveredColumn = defense)}>{text(value)}</td
+							onmouseenter={() => (hoveredColumn = defense)}
 						>
+							{text(value)}
+						</td>
 					{/each}
 				</tr>
 			{/each}

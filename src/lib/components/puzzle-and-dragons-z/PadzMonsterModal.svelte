@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import PadzMonsterIcon from '$lib/components/puzzle-and-dragons-z/PadzMonsterIcon.svelte';
-	import { loadPadzMonsters, loadPadzSkills } from '$lib/data/puzzle-and-dragons-z/data';
-	import { openModal } from '$lib/states/modal.svelte';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import PadzMonsterIcon from '#lib/components/puzzle-and-dragons-z/PadzMonsterIcon.svelte';
+	import { loadPadzMonsters, loadPadzSkills } from '#lib/data/puzzle-and-dragons-z/data.ts';
+	import { openModal } from '#lib/states/modal.svelte.ts';
 	import {
 		findPadzSkillByRef,
 		formatPadzElement,
@@ -19,7 +19,7 @@
 		getPadzTypeIcon,
 		type PadzMonster,
 		type PadzSkill
-	} from '$lib/utils/puzzle-and-dragons-z.utils';
+	} from '#lib/utils/puzzle-and-dragons-z.utils.ts';
 
 	interface Props {
 		monster: PadzMonster;
@@ -115,7 +115,7 @@
 	async function openSkill(skill?: PadzSkill | null) {
 		if (!skill) return;
 
-		const { default: PadzSkillModal } = await import('$lib/components/puzzle-and-dragons-z/PadzSkillModal.svelte');
+		const { default: PadzSkillModal } = await import('#lib/components/puzzle-and-dragons-z/PadzSkillModal.svelte');
 
 		openModal(PadzSkillModal, { skill });
 	}

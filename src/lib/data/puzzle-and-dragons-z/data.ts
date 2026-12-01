@@ -1,5 +1,5 @@
-import { createJsonLoader } from '$lib/data/json-loader';
-import type { PadzMonster, PadzSkill } from '$lib/utils/puzzle-and-dragons-z.utils';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
+import type { PadzMonster, PadzSkill } from '#lib/utils/puzzle-and-dragons-z.utils.ts';
 
 import monstersUrl from './monsters.json?url';
 import skillsUrl from './skills.json?url';

@@ -1,9 +1,9 @@
-import { loadDigimon } from '$lib/data/digimon-story-ts/data';
-import { loadPokemons } from '$lib/data/pmd-blue/data';
-import { getDigimonIcon, type Digimon } from '$lib/utils/digimon-story-ts.utils';
-import { getPokemonIcon, type Pokemon } from '$lib/utils/pmd-blue.utils';
-import recruitmentData from '$lib/data/digimon-world-next-order/recruitment.json';
-import type { StorageItemDiff, ValueChange } from '$lib/utils/local-storage-transfer.utils';
+import { loadDigimon } from '#lib/data/digimon-story-ts/data.ts';
+import { loadPokemons } from '#lib/data/pmd-blue/data.ts';
+import { getDigimonIcon, type Digimon } from '#lib/utils/digimon-story-ts.utils.ts';
+import { getPokemonIcon, type Pokemon } from '#lib/utils/pmd-blue.utils.ts';
+import recruitmentData from '#lib/data/digimon-world-next-order/recruitment.json';
+import type { StorageItemDiff, ValueChange } from '#lib/utils/local-storage-transfer.utils.ts';
 
 export type EntityVisual = {
 	src: string;

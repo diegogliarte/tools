@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { syncLocalStorageState } from '$lib/states/local-storage.svelte';
+	import { syncLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 
 	import MdiCheck from '~icons/mdi/check';
 

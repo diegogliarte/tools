@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { SuikodenRune } from '$lib/data/suikoden/suikoden-1/data';
+	import type { SuikodenRune } from '#lib/data/suikoden/suikoden-1/data.ts';
 
 	let { rune }: { rune: SuikodenRune | null } = $props();
 </script>

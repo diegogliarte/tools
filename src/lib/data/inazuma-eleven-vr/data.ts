@@ -1,5 +1,5 @@
-import { createJsonLoader } from '$lib/data/json-loader';
-import type { Hissatsu, Player } from '$lib/utils/inazuma-eleven-vr.utils';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
+import type { Hissatsu, Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 import braceletsUrl from './bracelets.json?url';
 import bootsUrl from './boots.json?url';

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { openModal } from '$lib/states/modal.svelte';
-	import { getPlayerElementClass, type Player } from '$lib/utils/inazuma-eleven-vr.utils';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { getPlayerElementClass, type Player } from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	interface Props {
 		player: Player;
@@ -13,7 +13,7 @@
 	async function open() {
 		if (!canOpenModal) return;
 
-		const { default: PlayerModal } = await import('$lib/components/inazuma-eleven-vr/PlayerModal.svelte');
+		const { default: PlayerModal } = await import('#lib/components/inazuma-eleven-vr/PlayerModal.svelte');
 		openModal(PlayerModal, { player });
 	}
 </script>

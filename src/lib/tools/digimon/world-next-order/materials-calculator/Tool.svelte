@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import { loadBuildingMaterials, type BuildingMaterialsData } from '$lib/data/digimon-world-next-order/data';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import { loadBuildingMaterials, type BuildingMaterialsData } from '#lib/data/digimon-world-next-order/data.ts';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 	import { SvelteMap } from 'svelte/reactivity';
 
 	type CalculatorState = {

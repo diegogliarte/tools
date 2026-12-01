@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import jsQR from 'jsqr';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
 
 	let video: HTMLVideoElement;
 	let canvas: HTMLCanvasElement;

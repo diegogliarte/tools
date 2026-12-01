@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ElementBadge from '$lib/components/inazuma-eleven/ElementBadge.svelte';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ElementBadge from '#lib/components/inazuma-eleven/ElementBadge.svelte';
 	import PlayerCell from './PlayerCell.svelte';
-	import type { Move, Player } from '$lib/utils/inazuma-eleven-1.utils';
+	import type { Move, Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 	let { move, players, onClose }: { move: Move; players: Player[]; onClose?: () => void } = $props();
 	const learnedBy = $derived(players.filter((player) => player.moves.some((entry) => entry.id === move.id)));

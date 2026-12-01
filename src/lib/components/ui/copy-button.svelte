@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { copy } from '$lib/utils/clipboard.utils';
-	import { messageToast } from '$lib/utils/toast.utils';
+	import { copy } from '#lib/utils/clipboard.utils.ts';
+	import { messageToast } from '#lib/utils/toast.utils.ts';
 	import MdiContentCopy from '~icons/mdi/content-copy';
 	import MdiCheck from '~icons/mdi/check';
 

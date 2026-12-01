@@ -2,20 +2,20 @@
 	import { onMount } from 'svelte';
 	import AlternativesCell from './components/AlternativesCell.svelte';
 	import TaskCell from './components/TaskCell.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import CheckboxInput from '$lib/components/ui/checkbox-input.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import { loadSlayerTasks } from '$lib/data/osrs/data';
-	import type { SlayerAssignment, SlayerMaster, SlayerTasksData } from '$lib/data/osrs/slayer-tasks.types';
-	import { createLocalStorageState } from '$lib/states/local-storage.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import CheckboxInput from '#lib/components/ui/checkbox-input.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import { loadSlayerTasks } from '#lib/data/osrs/data.ts';
+	import type { SlayerAssignment, SlayerMaster, SlayerTasksData } from '#lib/data/osrs/slayer-tasks.types.ts';
+	import { createLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 	import {
 		blockSlots,
 		requirementLabel,
 		unmetRequirements,
 		weightedChances,
 		type SlayerProfile
-	} from '$lib/utils/osrs/slayer-tasks.utils';
+	} from '#lib/utils/osrs/slayer-tasks.utils.ts';
 	import { SvelteMap } from 'svelte/reactivity';
 
 	type DisplayAlternative = {

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button.svelte';
-	import NumberInput from '$lib/components/ui/number-input.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import FileDrop from '$lib/components/ui/file-drop.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import NumberInput from '#lib/components/ui/number-input.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import FileDrop from '#lib/components/ui/file-drop.svelte';
 	import { untrack } from 'svelte';
 
 	import JSZip from 'jszip';

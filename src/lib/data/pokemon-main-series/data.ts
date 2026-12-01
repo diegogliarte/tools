@@ -1,4 +1,4 @@
-import { createJsonLoader } from '$lib/data/json-loader';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
 import gen1 from './generation-1.json?url';
 import gen2 from './generation-2.json?url';
 import gen3 from './generation-3.json?url';

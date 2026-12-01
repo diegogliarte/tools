@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { SuikodenCharacter } from '$lib/data/suikoden/suikoden-1/data';
+	import type { SuikodenCharacter } from '#lib/data/suikoden/suikoden-1/data.ts';
 
 	let { character }: { character: SuikodenCharacter } = $props();
 </script>

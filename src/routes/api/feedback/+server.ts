@@ -1,5 +1,4 @@
-import { json } from '@sveltejs/kit';
-import { env as privateEnv } from '$env/dynamic/private';
+import { NTFY_BASE_URL, NTFY_TOPIC, NTFY_TOKEN } from '$app/env/private';
 import type { RequestHandler } from './$types';
 
 export const prerender = false;
@@ -12,12 +11,12 @@ type FeedbackPayload = {
 };
 
 export const POST: RequestHandler = async ({ request, fetch, getClientAddress }) => {
-	const baseUrl = privateEnv.NTFY_BASE_URL;
-	const topic = privateEnv.NTFY_TOPIC;
-	const token = privateEnv.NTFY_TOKEN;
+	const baseUrl = NTFY_BASE_URL;
+	const topic = NTFY_TOPIC;
+	const token = NTFY_TOKEN;
 
 	if (!baseUrl || !topic || !token) {
-		return json({ error: 'Feedback environment variables are missing.' }, { status: 500 });
+		return Response.json({ error: 'Feedback environment variables are missing.' }, { status: 500 });
 	}
 
 	const payload = (await request.json()) as FeedbackPayload;
@@ -27,11 +26,11 @@ export const POST: RequestHandler = async ({ request, fetch, getClientAddress })
 	const userAgent = payload.userAgent?.trim();
 
 	if (!message) {
-		return json({ error: 'Message is required.' }, { status: 400 });
+		return Response.json({ error: 'Message is required.' }, { status: 400 });
 	}
 
 	if (message.length > 1200) {
-		return json({ error: 'Message is too long.' }, { status: 400 });
+		return Response.json({ error: 'Message is too long.' }, { status: 400 });
 	}
 
 	let clientIp = 'unknown';
@@ -59,8 +58,8 @@ export const POST: RequestHandler = async ({ request, fetch, getClientAddress })
 	});
 
 	if (!response.ok) {
-		return json({ error: 'Failed to forward feedback.' }, { status: 502 });
+		return Response.json({ error: 'Failed to forward feedback.' }, { status: 502 });
 	}
 
-	return json({ ok: true });
+	return Response.json({ ok: true });
 };

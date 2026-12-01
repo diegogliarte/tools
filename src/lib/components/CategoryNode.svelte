@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { ToolCategory } from '$lib/tools/types';
+	import type { ToolCategory } from '#lib/tools/types.ts';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { faviconUrl } from '$lib/utils/favicon.utils';
+	import { faviconUrl } from '#lib/utils/favicon.utils.ts';
 	import CategoryNode from './CategoryNode.svelte';
 
 	interface Props {
@@ -26,7 +26,7 @@
 		<!-- tools -->
 		{#each category.tools as tool (tool.href)}
 			<a
-				href={resolve(tool.href as `/${string}/${string}`)}
+				href={resolve(tool.href.slice(1) as `${string}/${string}`)}
 				class="truncate py-0.5 hover:text-accent {page.url.pathname === tool.href ? 'text-accent' : ''}"
 				title={tool.title}
 			>

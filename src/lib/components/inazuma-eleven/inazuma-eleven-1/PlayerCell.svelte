@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import { getElementClass, type Player } from '$lib/utils/inazuma-eleven-1.utils';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { getElementClass, type Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 	const positionColor = {
 		GK: 'bg-yellow-900',

@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import { loadPlayers } from '$lib/data/inazuma-eleven-vr/data';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import { loadPlayers } from '#lib/data/inazuma-eleven-vr/data.ts';
 
 	import {
 		calculateATDFStats,
 		type Player,
 		computePlayerTier,
 		getPlayerElementClass
-	} from '$lib/utils/inazuma-eleven-vr.utils';
+	} from '#lib/utils/inazuma-eleven-vr.utils.ts';
 
 	interface Props {
 		player: Player;

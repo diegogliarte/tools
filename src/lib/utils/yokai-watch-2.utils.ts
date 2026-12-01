@@ -1,4 +1,4 @@
-import type { Yokai } from '$lib/data/yokai-watch-2/data';
+import type { Yokai } from '#lib/data/yokai-watch-2/data.ts';
 
 const tribeClasses: Record<string, string> = {
 	Brave: 'bg-red-900',

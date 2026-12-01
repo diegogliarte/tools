@@ -4,13 +4,13 @@
 
 	import './layout.css';
 
-	import Navbar from '$lib/components/Navbar.svelte';
-	import Sidebar from '$lib/components/Sidebar.svelte';
-	import Footer from '$lib/components/Footer.svelte';
-	import Toast from '$lib/components/ui/toast.svelte';
+	import Navbar from '#lib/components/Navbar.svelte';
+	import Sidebar from '#lib/components/Sidebar.svelte';
+	import Footer from '#lib/components/Footer.svelte';
+	import Toast from '#lib/components/ui/toast.svelte';
 
-	import { modalState, closeModal } from '$lib/states/modal.svelte';
-	import { getCookies, setCookies } from '$lib/utils/cookies.utils';
+	import { modalState, closeModal } from '#lib/states/modal.svelte.ts';
+	import { getCookies, setCookies } from '#lib/utils/cookies.utils.ts';
 
 	let { children }: LayoutProps = $props();
 

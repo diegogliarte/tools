@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import DigimonIcon from '$lib/components/digimon-story-ts/DigimonIcon.svelte';
-	import { loadDigimon, loadSkills } from '$lib/data/digimon-story-ts/data';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import DigimonIcon from '#lib/components/digimon-story-ts/DigimonIcon.svelte';
+	import { loadDigimon, loadSkills } from '#lib/data/digimon-story-ts/data.ts';
 
-	import { type Digimon, type Skill, getDigimonIcon, getSkillIcon } from '$lib/utils/digimon-story-ts.utils';
+	import { type Digimon, type Skill, getDigimonIcon, getSkillIcon } from '#lib/utils/digimon-story-ts.utils.ts';
 
 	interface Props {
 		digimon: Digimon;

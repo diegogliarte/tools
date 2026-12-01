@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { tooltipAction } from '$lib/actions/tooltip';
-	import { syncLocalStorageState } from '$lib/states/local-storage.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
+	import { syncLocalStorageState } from '#lib/states/local-storage.svelte.ts';
 	import { SvelteMap } from 'svelte/reactivity';
 
 	type Option =

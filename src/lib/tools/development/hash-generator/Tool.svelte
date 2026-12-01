@@ -1,6 +1,6 @@
 <script lang="ts">
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
 	import CryptoJS from 'crypto-js';
 
 	const { MD5, SHA1, SHA256, SHA224, SHA512, SHA384, SHA3, RIPEMD160, enc } = CryptoJS;

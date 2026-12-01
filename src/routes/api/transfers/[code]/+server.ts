@@ -1,5 +1,5 @@
-import { error, json } from '@sveltejs/kit';
-import { getTransferStore } from '$lib/server/transfers';
+import { error } from '@sveltejs/kit';
+import { getTransferStore } from '#lib/server/transfers.ts';
 import type { RequestHandler } from './$types';
 
 export const prerender = false;
@@ -28,5 +28,5 @@ export const GET: RequestHandler = async ({ params }) => {
 		error(410, 'Transfer code has expired.');
 	}
 
-	return json(entry.data);
+	return Response.json(entry.data);
 };

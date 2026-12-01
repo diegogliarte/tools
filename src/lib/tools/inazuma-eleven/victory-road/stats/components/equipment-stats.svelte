@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
 
-	import { loadEquipment, type EquipmentItem } from '$lib/data/inazuma-eleven-vr/data';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte.js';
+	import { loadEquipment, type EquipmentItem } from '#lib/data/inazuma-eleven-vr/data.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.js';
 
 	let raw = $state<EquipmentItem[]>([]);
 

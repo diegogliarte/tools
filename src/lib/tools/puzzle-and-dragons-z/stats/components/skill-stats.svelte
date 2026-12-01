@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import PadzSkillCell from '$lib/components/puzzle-and-dragons-z/PadzSkillCell.svelte';
-	import { loadPadzSkills } from '$lib/data/puzzle-and-dragons-z/data';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import PadzSkillCell from '#lib/components/puzzle-and-dragons-z/PadzSkillCell.svelte';
+	import { loadPadzSkills } from '#lib/data/puzzle-and-dragons-z/data.ts';
 	import {
 		formatPadzNumber,
 		formatPadzSkillCategory,
 		getPadzSkillCost,
 		getPadzSkillSearchText,
 		type PadzSkill
-	} from '$lib/utils/puzzle-and-dragons-z.utils';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte';
+	} from '#lib/utils/puzzle-and-dragons-z.utils.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.ts';
 
 	let skills = $state<PadzSkill[]>([]);
 

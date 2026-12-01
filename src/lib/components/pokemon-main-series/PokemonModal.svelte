@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { SvelteMap, SvelteSet } from 'svelte/reactivity';
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import TypeBadge from '$lib/components/pokemon/TypeBadge.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
-	import { gameOptions, type GenerationData, type MainPokemon } from '$lib/data/pokemon-main-series/data';
-	import { getPokemonTypeColor } from '$lib/utils/pokemon.utils';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import TypeBadge from '#lib/components/pokemon/TypeBadge.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
+	import { gameOptions, type GenerationData, type MainPokemon } from '#lib/data/pokemon-main-series/data.ts';
+	import { getPokemonTypeColor } from '#lib/utils/pokemon.utils.ts';
 	let { pokemon, data, onClose }: { pokemon: MainPokemon; data: GenerationData; onClose?: () => void } = $props();
 	let group = $state(data.versionGroups[0].value);
 	const moveKey = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -139,14 +139,15 @@
 							type="button"
 							class="w-16 cursor-pointer hover:text-accent"
 							onclick={() => openPokemon(entry.pokemon)}
-							><span class="block h-16 w-16 border border-text/35 {getPokemonTypeColor(entry.pokemon.types[0])}"
-								><img
+						>
+							<span class="block h-16 w-16 border border-text/35 {getPokemonTypeColor(entry.pokemon.types[0])}">
+								<img
 									src={entry.pokemon.sprite}
 									alt={entry.pokemon.name}
 									class="h-full w-full object-contain [image-rendering:pixelated]"
-								/></span
-							>{entry.pokemon.name}</button
-						>{/each}
+								/>
+							</span>{entry.pokemon.name}
+						</button>{/each}
 				</div>{/each}
 		</div>{/if}
 	<div class="mb-3 w-56">
@@ -165,11 +166,11 @@
 				</div>{/each}{#each locations as location (location.key)}<div
 					class="grid grid-cols-[1fr_auto_auto_auto] gap-3 border-b border-text/15 py-1"
 				>
-					<span>{location.location}</span><span class="opacity-60">{location.version}</span><span
-						>{location.method}</span
-					><span
-						>Lv. {location.minLevel}{location.maxLevel !== location.minLevel ? `–${location.maxLevel}` : ''} · {location.chance}%</span
-					>
+					<span>{location.location}</span><span class="opacity-60">{location.version}</span><span>
+						{location.method}
+					</span><span>
+						Lv. {location.minLevel}{location.maxLevel !== location.minLevel ? `–${location.maxLevel}` : ''} · {location.chance}%
+					</span>
 				</div>{/each}
 		</div>{/if}
 	<h3 class="mb-2 font-bold">Learnable moves</h3>
@@ -180,12 +181,13 @@
 						type="button"
 						class="block w-full cursor-pointer text-left text-xs hover:text-accent"
 						onclick={() => openMove(move.name)}
-						>{move.level
+					>
+						{move.level
 							? `Lv. ${move.level}: `
 							: moveByName.get(moveKey(move.name))?.machines[group]
 								? `${moveByName.get(moveKey(move.name))?.machines[group]}: `
-								: ''}{move.name}</button
-					>{/each}
+								: ''}{move.name}
+					</button>{/each}
 			</div>{/each}
 	</div>
 </Modal>

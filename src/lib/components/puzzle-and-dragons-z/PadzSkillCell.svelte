@@ -1,12 +1,12 @@
 <script lang="ts">
-	import Cell from '$lib/components/ui/cell.svelte';
-	import { openModal } from '$lib/states/modal.svelte';
+	import Cell from '#lib/components/ui/cell.svelte';
+	import { openModal } from '#lib/states/modal.svelte.ts';
 	import {
 		formatPadzNumber,
 		formatPadzSkillCategory,
 		getPadzSkillCost,
 		type PadzSkill
-	} from '$lib/utils/puzzle-and-dragons-z.utils';
+	} from '#lib/utils/puzzle-and-dragons-z.utils.ts';
 
 	interface Props {
 		skill: PadzSkill;
@@ -15,7 +15,7 @@
 	let { skill }: Props = $props();
 
 	async function open() {
-		const { default: PadzSkillModal } = await import('$lib/components/puzzle-and-dragons-z/PadzSkillModal.svelte');
+		const { default: PadzSkillModal } = await import('#lib/components/puzzle-and-dragons-z/PadzSkillModal.svelte');
 
 		openModal(PadzSkillModal, { skill });
 	}

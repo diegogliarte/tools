@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import { gameOptions, loadGame, type GameData } from '$lib/data/inazuma-eleven/original-series/data';
+	import Button from '#lib/components/ui/button.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import { gameOptions, loadGame, type GameData } from '#lib/data/inazuma-eleven/original-series/data.ts';
 	import EquipmentStats from './components/equipment-stats.svelte';
 	import MoveStats from './components/move-stats.svelte';
 	import PlayerStats from './components/player-stats.svelte';

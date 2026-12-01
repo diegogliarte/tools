@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Modal from '$lib/components/ui/modal.svelte';
-	import ModalPortrait from '$lib/components/ui/modal-portrait.svelte';
-	import { getElementClass, type Player } from '$lib/utils/inazuma-eleven-1.utils';
+	import Modal from '#lib/components/ui/modal.svelte';
+	import ModalPortrait from '#lib/components/ui/modal-portrait.svelte';
+	import { getElementClass, type Player } from '#lib/utils/inazuma-eleven-1.utils.ts';
 
 	let { player, onClose }: { player: Player; onClose?: () => void } = $props();
 

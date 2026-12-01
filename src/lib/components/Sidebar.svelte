@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { toolsTree } from '$lib/core/tools-tree';
+	import { toolsTree } from '#lib/core/tools-tree.ts';
 	import CategoryNode from './CategoryNode.svelte';
 
 	interface Props {

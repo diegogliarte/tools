@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CheckboxChipGroup from '$lib/components/ui/checkbox-chip-group.svelte';
-	import DataTable, { type Column } from '$lib/components/ui/data-table.svelte';
-	import FavouriteFoodCell from '$lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
-	import YokaiCell from '$lib/components/yokai-watch-2/YokaiCell.svelte';
-	import { loadYokaiWatch2Data, type Yokai } from '$lib/data/yokai-watch-2/data';
-	import { addMissingFilterOptions, unique } from '$lib/utils/filters.utils.svelte';
-	import { getYokaiSearchText } from '$lib/utils/yokai-watch-2.utils';
+	import CheckboxChipGroup from '#lib/components/ui/checkbox-chip-group.svelte';
+	import DataTable, { type Column } from '#lib/components/ui/data-table.svelte';
+	import FavouriteFoodCell from '#lib/components/yokai-watch-2/FavouriteFoodCell.svelte';
+	import YokaiCell from '#lib/components/yokai-watch-2/YokaiCell.svelte';
+	import { loadYokaiWatch2Data, type Yokai } from '#lib/data/yokai-watch-2/data.ts';
+	import { addMissingFilterOptions, unique } from '#lib/utils/filters.utils.svelte.ts';
+	import { getYokaiSearchText } from '#lib/utils/yokai-watch-2.utils.ts';
 
 	type StatsRow = Yokai & {
 		yokai: Yokai;

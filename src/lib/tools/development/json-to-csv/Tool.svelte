@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { SvelteSet } from 'svelte/reactivity';
-	import TextArea from '$lib/components/ui/text-area.svelte';
-	import TextInput from '$lib/components/ui/text-input.svelte';
-	import SelectInput from '$lib/components/ui/select-input.svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import LabeledRow from '$lib/components/ui/labeled-row.svelte';
-	import CopyButton from '$lib/components/ui/copy-button.svelte';
+	import TextArea from '#lib/components/ui/text-area.svelte';
+	import TextInput from '#lib/components/ui/text-input.svelte';
+	import SelectInput from '#lib/components/ui/select-input.svelte';
+	import Button from '#lib/components/ui/button.svelte';
+	import LabeledRow from '#lib/components/ui/labeled-row.svelte';
+	import CopyButton from '#lib/components/ui/copy-button.svelte';
 
 	type CsvRow = Record<string, string>;
 	type JsonRoot = 'array' | 'object';

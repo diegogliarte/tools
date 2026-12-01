@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Button from '$lib/components/ui/button.svelte';
-	import { loadPokemons } from '$lib/data/pmd-blue/data';
-	import type { Pokemon } from '$lib/utils/pmd-blue.utils';
+	import Button from '#lib/components/ui/button.svelte';
+	import { loadPokemons } from '#lib/data/pmd-blue/data.ts';
+	import type { Pokemon } from '#lib/utils/pmd-blue.utils.ts';
 	import FriendList from './components/friend-list.svelte';
 	import RecruitmentChecklist from './components/recruitment-checklist.svelte';
 

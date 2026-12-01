@@ -4,8 +4,8 @@ import type {
 	ToolCategoryMetadata,
 	ToolComponentModule,
 	ToolDefinition
-} from '$lib/tools/types';
-import { slugify } from '$lib/utils/slug.utils';
+} from '#lib/tools/types.ts';
+import { slugify } from '#lib/utils/slug.utils.ts';
 
 type ToolIndexModule = {
 	tool?: ToolDefinition;

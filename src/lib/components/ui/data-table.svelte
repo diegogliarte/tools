@@ -1,14 +1,14 @@
 <script module lang="ts">
-	export type { Column } from '$lib/components/ui/data-table.types';
+	export type { Column } from '#lib/components/ui/data-table.types.ts';
 </script>
 
 <script lang="ts" generics="RowType extends object">
-	import { tooltipAction } from '$lib/actions/tooltip';
-	import TextInput from '$lib/components/ui/text-input.svelte';
+	import { tooltipAction } from '#lib/actions/tooltip.ts';
+	import TextInput from '#lib/components/ui/text-input.svelte';
 	import MdiChevronUp from '~icons/mdi/chevron-up';
 	import MdiChevronDown from '~icons/mdi/chevron-down';
 	import MdiChevronUpDown from '~icons/mdi/chevron-up-down';
-	import type { CellImage, Column as DataTableColumn, SortValue } from '$lib/components/ui/data-table.types';
+	import type { CellImage, Column as DataTableColumn, SortValue } from '#lib/components/ui/data-table.types.ts';
 
 	interface Props<RowType extends object> {
 		columns: DataTableColumn<RowType>[];

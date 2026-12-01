@@ -1,4 +1,4 @@
-import { createJsonLoader } from '$lib/data/json-loader';
+import { createJsonLoader } from '#lib/data/json-loader.ts';
 import emojiSearchUrl from './emoji-search.json?url';
 
 export type EmojiSearchItem = {
