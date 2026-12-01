@@ -1,4 +1,4 @@
-export const defaultFavicon = '/favicons/tools.png';
+export const defaultFavicon = '/favicons/tools.ico';
 
 export function faviconUrl(favicon?: string | null) {
 	return favicon ?? defaultFavicon;

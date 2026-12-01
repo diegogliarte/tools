@@ -1,0 +1,5287 @@
+{
+	"game": "Suikoden I HD Remaster",
+	"source": {
+		"kind": "installed-game",
+		"platform": "Steam",
+		"unityVersion": "2022.3.28f1",
+		"catalogSha256": "58050334a4a236ae06e97a5d6b6f1c715ba5171bb03a4fe8c6890c55cca9d7ec",
+		"metadataSha256": "abb6489ca1ef1728f9de74f64a64d9c109f5ddd5ba9046226ea964b15b62f964",
+		"note": "Names and IDs come from the installed remaster's Addressables. Level-1 defaults, actual growth types, growth tables, weapons, ranges, and weapon attack values were extracted from its IL2CPP executable and metadata."
+	},
+	"mechanics": {
+		"statOrder": ["power", "skill", "defense", "speed", "magic", "luck"],
+		"hpUsesPowerGrowthType": true,
+		"note": "The game stores seven growth bytes, but its level-up routine uses bytes 0-5 for the six stats and reuses byte 0 for HP. The seventh serialized byte is retained only in rawGrowthTypes."
+	},
+	"profiles": {
+		"hp": [
+			{
+				"type": 0,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 3,
+							"max": 5,
+							"average": 3.761719,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 189
+								},
+								{
+									"value": 4,
+									"count": 256
+								},
+								{
+									"value": 5,
+									"count": 67
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 5,
+							"max": 7,
+							"average": 6.25,
+							"outcomes": [
+								{
+									"value": 5,
+									"count": 64
+								},
+								{
+									"value": 6,
+									"count": 256
+								},
+								{
+									"value": 7,
+									"count": 192
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 3,
+							"max": 5,
+							"average": 4.34375,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 40
+								},
+								{
+									"value": 4,
+									"count": 256
+								},
+								{
+									"value": 5,
+									"count": 216
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 1,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.972656,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 135
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 121
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 6,
+							"max": 8,
+							"average": 6.875,
+							"outcomes": [
+								{
+									"value": 6,
+									"count": 160
+								},
+								{
+									"value": 7,
+									"count": 256
+								},
+								{
+									"value": 8,
+									"count": 96
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 3,
+							"max": 5,
+							"average": 4.34375,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 40
+								},
+								{
+									"value": 4,
+									"count": 256
+								},
+								{
+									"value": 5,
+									"count": 216
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 2,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 5,
+							"max": 7,
+							"average": 6.128906,
+							"outcomes": [
+								{
+									"value": 5,
+									"count": 95
+								},
+								{
+									"value": 6,
+									"count": 256
+								},
+								{
+									"value": 7,
+									"count": 161
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 7.75,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 192
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 64
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.855469,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 165
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 91
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 3,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 7.550781,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 243
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 13
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 8,
+							"max": 9,
+							"average": 8.5,
+							"outcomes": [
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 5.113281,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 99
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 157
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 4,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 8.394531,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 27
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 229
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 9,
+							"max": 10,
+							"average": 9.5,
+							"outcomes": [
+								{
+									"value": 9,
+									"count": 256
+								},
+								{
+									"value": 10,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.855469,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 165
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 91
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 5,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 8,
+							"max": 10,
+							"average": 9.234375,
+							"outcomes": [
+								{
+									"value": 8,
+									"count": 68
+								},
+								{
+									"value": 9,
+									"count": 256
+								},
+								{
+									"value": 10,
+									"count": 188
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 10,
+							"max": 12,
+							"average": 10.75,
+							"outcomes": [
+								{
+									"value": 10,
+									"count": 192
+								},
+								{
+									"value": 11,
+									"count": 256
+								},
+								{
+									"value": 12,
+									"count": 64
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.855469,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 165
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 91
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 6,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 10,
+							"max": 12,
+							"average": 10.707031,
+							"outcomes": [
+								{
+									"value": 10,
+									"count": 203
+								},
+								{
+									"value": 11,
+									"count": 256
+								},
+								{
+									"value": 12,
+									"count": 53
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 11,
+							"max": 12,
+							"average": 11.5,
+							"outcomes": [
+								{
+									"value": 11,
+									"count": 256
+								},
+								{
+									"value": 12,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.855469,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 165
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 91
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 7,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 11,
+							"max": 13,
+							"average": 12.183594,
+							"outcomes": [
+								{
+									"value": 11,
+									"count": 81
+								},
+								{
+									"value": 12,
+									"count": 256
+								},
+								{
+									"value": 13,
+									"count": 175
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 11,
+							"max": 13,
+							"average": 12.25,
+							"outcomes": [
+								{
+									"value": 11,
+									"count": 64
+								},
+								{
+									"value": 12,
+									"count": 256
+								},
+								{
+									"value": 13,
+									"count": 192
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 5.113281,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 99
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 157
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 8,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 13,
+							"max": 15,
+							"average": 13.65625,
+							"outcomes": [
+								{
+									"value": 13,
+									"count": 216
+								},
+								{
+									"value": 14,
+									"count": 256
+								},
+								{
+									"value": 15,
+									"count": 40
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 13,
+							"max": 14,
+							"average": 13.5,
+							"outcomes": [
+								{
+									"value": 13,
+									"count": 256
+								},
+								{
+									"value": 14,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 5.371094,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 33
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 223
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 9,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 19,
+							"max": 21,
+							"average": 20.234375,
+							"outcomes": [
+								{
+									"value": 19,
+									"count": 68
+								},
+								{
+									"value": 20,
+									"count": 256
+								},
+								{
+									"value": 21,
+									"count": 188
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 5,
+							"max": 6,
+							"average": 5.5,
+							"outcomes": [
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 5,
+							"max": 7,
+							"average": 5.625,
+							"outcomes": [
+								{
+									"value": 5,
+									"count": 224
+								},
+								{
+									"value": 6,
+									"count": 256
+								},
+								{
+									"value": 7,
+									"count": 32
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 10,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 10,
+							"max": 12,
+							"average": 10.917969,
+							"outcomes": [
+								{
+									"value": 10,
+									"count": 149
+								},
+								{
+									"value": 11,
+									"count": 256
+								},
+								{
+									"value": 12,
+									"count": 107
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 5.0,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 128
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 128
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 3,
+							"max": 5,
+							"average": 4.34375,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 40
+								},
+								{
+									"value": 4,
+									"count": 256
+								},
+								{
+									"value": 5,
+									"count": 216
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 11,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 7.972656,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 135
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 121
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 9,
+							"max": 11,
+							"average": 10.25,
+							"outcomes": [
+								{
+									"value": 9,
+									"count": 64
+								},
+								{
+									"value": 10,
+									"count": 256
+								},
+								{
+									"value": 11,
+									"count": 192
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 8,
+							"max": 10,
+							"average": 9.472656,
+							"outcomes": [
+								{
+									"value": 8,
+									"count": 7
+								},
+								{
+									"value": 9,
+									"count": 256
+								},
+								{
+									"value": 10,
+									"count": 249
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 12,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.707031,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 203
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 53
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 8.25,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 64
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 192
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 8,
+							"max": 10,
+							"average": 8.703125,
+							"outcomes": [
+								{
+									"value": 8,
+									"count": 204
+								},
+								{
+									"value": 9,
+									"count": 256
+								},
+								{
+									"value": 10,
+									"count": 52
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 13,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 7,
+							"max": 9,
+							"average": 8.394531,
+							"outcomes": [
+								{
+									"value": 7,
+									"count": 27
+								},
+								{
+									"value": 8,
+									"count": 256
+								},
+								{
+									"value": 9,
+									"count": 229
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 9,
+							"max": 10,
+							"average": 9.5,
+							"outcomes": [
+								{
+									"value": 9,
+									"count": 256
+								},
+								{
+									"value": 10,
+									"count": 256
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 4,
+							"max": 6,
+							"average": 4.855469,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 165
+								},
+								{
+									"value": 5,
+									"count": 256
+								},
+								{
+									"value": 6,
+									"count": 91
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 14,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 3,
+							"max": 5,
+							"average": 3.972656,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 135
+								},
+								{
+									"value": 4,
+									"count": 256
+								},
+								{
+									"value": 5,
+									"count": 121
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 5,
+							"max": 7,
+							"average": 6.324219,
+							"outcomes": [
+								{
+									"value": 5,
+									"count": 45
+								},
+								{
+									"value": 6,
+									"count": 256
+								},
+								{
+									"value": 7,
+									"count": 211
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 17,
+							"max": 19,
+							"average": 17.550781,
+							"outcomes": [
+								{
+									"value": 17,
+									"count": 243
+								},
+								{
+									"value": 18,
+									"count": 256
+								},
+								{
+									"value": 19,
+									"count": 13
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 15,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 4,
+							"average": 3.289062,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 54
+								},
+								{
+									"value": 3,
+									"count": 256
+								},
+								{
+									"value": 4,
+									"count": 202
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 4,
+							"average": 2.875,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 160
+								},
+								{
+									"value": 3,
+									"count": 256
+								},
+								{
+									"value": 4,
+									"count": 96
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 1,
+							"max": 3,
+							"average": 2.421875,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 20
+								},
+								{
+									"value": 2,
+									"count": 256
+								},
+								{
+									"value": 3,
+									"count": 236
+								}
+							]
+						}
+					}
+				]
+			}
+		],
+		"stats": [
+			{
+				"type": 0,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.945312,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 14
+								},
+								{
+									"value": 1,
+									"count": 242
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.671875,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 84
+								},
+								{
+									"value": 1,
+									"count": 172
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.382812,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 158
+								},
+								{
+									"value": 1,
+									"count": 98
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 1,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.3125,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 176
+								},
+								{
+									"value": 2,
+									"count": 80
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.875,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 32
+								},
+								{
+									"value": 1,
+									"count": 224
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.484375,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 132
+								},
+								{
+									"value": 1,
+									"count": 124
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 2,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.683594,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 81
+								},
+								{
+									"value": 2,
+									"count": 175
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.125,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 224
+								},
+								{
+									"value": 2,
+									"count": 32
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.5625,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 112
+								},
+								{
+									"value": 1,
+									"count": 144
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 3,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.050781,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 243
+								},
+								{
+									"value": 3,
+									"count": 13
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.421875,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 148
+								},
+								{
+									"value": 2,
+									"count": 108
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.5625,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 112
+								},
+								{
+									"value": 1,
+									"count": 144
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 4,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.523438,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 122
+								},
+								{
+									"value": 3,
+									"count": 134
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.699219,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 77
+								},
+								{
+									"value": 2,
+									"count": 179
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.5625,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 112
+								},
+								{
+									"value": 1,
+									"count": 144
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 5,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.894531,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 27
+								},
+								{
+									"value": 3,
+									"count": 229
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.949219,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 13
+								},
+								{
+									"value": 2,
+									"count": 243
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.613281,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 99
+								},
+								{
+									"value": 1,
+									"count": 157
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 6,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 3,
+							"max": 4,
+							"average": 3.261719,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 189
+								},
+								{
+									"value": 4,
+									"count": 67
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.199219,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 205
+								},
+								{
+									"value": 3,
+									"count": 51
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.691406,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 79
+								},
+								{
+									"value": 1,
+									"count": 177
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 7,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 3,
+							"max": 4,
+							"average": 3.789062,
+							"outcomes": [
+								{
+									"value": 3,
+									"count": 54
+								},
+								{
+									"value": 4,
+									"count": 202
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.398438,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 154
+								},
+								{
+									"value": 3,
+									"count": 102
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.84375,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 40
+								},
+								{
+									"value": 1,
+									"count": 216
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 8,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 4,
+							"max": 5,
+							"average": 4.367188,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 162
+								},
+								{
+									"value": 5,
+									"count": 94
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.625,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 96
+								},
+								{
+									"value": 3,
+									"count": 160
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.972656,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 7
+								},
+								{
+									"value": 1,
+									"count": 249
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 9,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 14
+						},
+						"gain": {
+							"min": 6,
+							"max": 7,
+							"average": 6.570312,
+							"outcomes": [
+								{
+									"value": 6,
+									"count": 110
+								},
+								{
+									"value": 7,
+									"count": 146
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 15,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.640625,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 92
+								},
+								{
+									"value": 2,
+									"count": 164
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.765625,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 60
+								},
+								{
+									"value": 1,
+									"count": 196
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 10,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 14
+						},
+						"gain": {
+							"min": 4,
+							"max": 5,
+							"average": 4.101562,
+							"outcomes": [
+								{
+									"value": 4,
+									"count": 230
+								},
+								{
+									"value": 5,
+									"count": 26
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 15,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.375,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 160
+								},
+								{
+									"value": 2,
+									"count": 96
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.640625,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 92
+								},
+								{
+									"value": 1,
+									"count": 164
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 11,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.789062,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 54
+								},
+								{
+									"value": 3,
+									"count": 202
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.375,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 160
+								},
+								{
+									"value": 3,
+									"count": 96
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.921875,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 20
+								},
+								{
+									"value": 2,
+									"count": 236
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 12,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.101562,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 230
+								},
+								{
+									"value": 3,
+									"count": 26
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.875,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 32
+								},
+								{
+									"value": 2,
+									"count": 224
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.792969,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 53
+								},
+								{
+									"value": 2,
+									"count": 203
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 13,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.523438,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 122
+								},
+								{
+									"value": 3,
+									"count": 134
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.5,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 128
+								},
+								{
+									"value": 1,
+									"count": 128
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.691406,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 79
+								},
+								{
+									"value": 3,
+									"count": 177
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 14,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 59
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.367188,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 162
+								},
+								{
+									"value": 1,
+									"count": 94
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 79
+						},
+						"gain": {
+							"min": 0,
+							"max": 1,
+							"average": 0.546875,
+							"outcomes": [
+								{
+									"value": 0,
+									"count": 116
+								},
+								{
+									"value": 1,
+									"count": 140
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 80,
+							"max": 99
+						},
+						"gain": {
+							"min": 10,
+							"max": 10,
+							"average": 10.0,
+							"outcomes": [
+								{
+									"value": 10,
+									"count": 256
+								}
+							]
+						}
+					}
+				]
+			},
+			{
+				"type": 15,
+				"bands": [
+					{
+						"levels": {
+							"min": 2,
+							"max": 19
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.789062,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 54
+								},
+								{
+									"value": 3,
+									"count": 202
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 20,
+							"max": 59
+						},
+						"gain": {
+							"min": 2,
+							"max": 3,
+							"average": 2.375,
+							"outcomes": [
+								{
+									"value": 2,
+									"count": 160
+								},
+								{
+									"value": 3,
+									"count": 96
+								}
+							]
+						}
+					},
+					{
+						"levels": {
+							"min": 60,
+							"max": 99
+						},
+						"gain": {
+							"min": 1,
+							"max": 2,
+							"average": 1.921875,
+							"outcomes": [
+								{
+									"value": 1,
+									"count": 20
+								},
+								{
+									"value": 2,
+									"count": 236
+								}
+							]
+						}
+					}
+				]
+			}
+		]
+	},
+	"characters": [
+		{
+			"id": "are",
+			"gameId": 48,
+			"faceId": 43,
+			"name": "Alen",
+			"nameStringId": 4,
+			"portrait": "/data/suikoden/suikoden-1/portraits/048.png",
+			"rune": {
+				"id": 27,
+				"name": "Rage Rune",
+				"description": "Allows the bearer to use advanced Fire magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 25,
+				"power": 17,
+				"skill": 15,
+				"defense": 16,
+				"speed": 11,
+				"magic": 15,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 5,
+				"speed": 4,
+				"magic": 5,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 5, 4, 5, 4, 5],
+			"weapon": {
+				"id": 42,
+				"range": "S",
+				"names": ["Fire Sword", "Flame Sword", "True Flame Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "anj",
+			"gameId": 11,
+			"faceId": 41,
+			"name": "Anji",
+			"nameStringId": 2,
+			"portrait": "/data/suikoden/suikoden-1/portraits/011.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 18,
+				"skill": 17,
+				"defense": 9,
+				"speed": 15,
+				"magic": 7,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 5,
+				"defense": 3,
+				"speed": 5,
+				"magic": 2,
+				"luck": 2
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 5, 3, 5, 2, 2, 5],
+			"weapon": {
+				"id": 46,
+				"range": "M",
+				"names": ["Demon Spear", "Demon God Spear", "Demon Army Spear"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "ant",
+			"gameId": 101,
+			"faceId": 42,
+			"name": "Antonio",
+			"nameStringId": 3,
+			"portrait": "/data/suikoden/suikoden-1/portraits/101.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 18,
+				"power": 16,
+				"skill": 17,
+				"defense": 12,
+				"speed": 13,
+				"magic": 5,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 3,
+				"defense": 3,
+				"speed": 4,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 3, 3, 4, 1, 3, 3],
+			"weapon": {
+				"id": 68,
+				"range": "M",
+				"names": ["Milk Pan", "Frying Pan", "Ceramic Pan"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "blk",
+			"gameId": 73,
+			"faceId": 46,
+			"name": "Blackman",
+			"nameStringId": 7,
+			"portrait": "/data/suikoden/suikoden-1/portraits/073.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 28,
+				"power": 16,
+				"skill": 9,
+				"defense": 18,
+				"speed": 8,
+				"magic": 5,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 3,
+				"defense": 6,
+				"speed": 3,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 3, 6, 3, 1, 3, 7],
+			"weapon": {
+				"id": 58,
+				"range": "M",
+				"names": ["Seeding Hoe", "Grass Hoe", "Harvest Hoe"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "kam",
+			"gameId": 3,
+			"faceId": 71,
+			"name": "Camille",
+			"nameStringId": 32,
+			"portrait": "/data/suikoden/suikoden-1/portraits/003.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 19,
+				"defense": 12,
+				"speed": 18,
+				"magic": 13,
+				"luck": 12
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 8,
+				"defense": 4,
+				"speed": 5,
+				"magic": 5,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 8, 4, 5, 5, 3, 4],
+			"weapon": {
+				"id": 6,
+				"range": "M",
+				"names": ["Garm", "Fenrir", "Loki"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "cre",
+			"gameId": 1,
+			"faceId": 49,
+			"name": "Cleo",
+			"nameStringId": 10,
+			"portrait": "/data/suikoden/suikoden-1/portraits/001.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 12,
+				"skill": 20,
+				"defense": 15,
+				"speed": 12,
+				"magic": 21,
+				"luck": 20
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 6,
+				"defense": 5,
+				"speed": 6,
+				"magic": 6,
+				"luck": 2
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 6, 5, 6, 6, 2, 4],
+			"weapon": {
+				"id": 4,
+				"range": "L",
+				"names": ["Flying Dagger", "Flying Moon Dagger", "Flying Moonstar Dagger"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "kra",
+			"gameId": 53,
+			"faceId": 77,
+			"name": "Clive",
+			"nameStringId": 38,
+			"portrait": "/data/suikoden/suikoden-1/portraits/053.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 16,
+				"skill": 22,
+				"defense": 9,
+				"speed": 17,
+				"magic": 5,
+				"luck": 6
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 8,
+				"defense": 3,
+				"speed": 6,
+				"magic": 2,
+				"luck": 1
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 8, 3, 6, 2, 1, 5],
+			"weapon": {
+				"id": 74,
+				"range": "L",
+				"names": ["Windschuss", "Sturmschuss", "Zyklonschuss"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "crw",
+			"gameId": 64,
+			"faceId": 52,
+			"name": "Crowley",
+			"nameStringId": 13,
+			"portrait": "/data/suikoden/suikoden-1/portraits/064.png",
+			"rune": {
+				"id": 29,
+				"name": "Cyclone Rune",
+				"description": "Allows the bearer to use advanced Wind magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 7,
+				"skill": 6,
+				"defense": 5,
+				"speed": 9,
+				"magic": 27,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 2,
+				"skill": 3,
+				"defense": 1,
+				"speed": 5,
+				"magic": 8,
+				"luck": 3
+			},
+			"hpGrowthType": 2,
+			"rawGrowthTypes": [2, 3, 1, 5, 8, 3, 3],
+			"weapon": {
+				"id": 76,
+				"range": "S",
+				"names": ["Comet Rod", "Meteor Rod", "Cosmos Rod"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "eik",
+			"gameId": 66,
+			"faceId": 54,
+			"name": "Eikei",
+			"nameStringId": 15,
+			"portrait": "/data/suikoden/suikoden-1/portraits/066.png",
+			"rune": {
+				"id": 14,
+				"name": "Double-Jab Rune",
+				"description": "Allows the bearer to attack twice.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 16,
+				"skill": 19,
+				"defense": 17,
+				"speed": 13,
+				"magic": 2,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 2,
+				"magic": 0,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 2, 0, 3, 6],
+			"weapon": {
+				"id": 64,
+				"range": "S",
+				"names": ["The Wolf", "The Tiger", "The Dragon"],
+				"nameLevels": [8, 16],
+				"attack": [6, 8, 10, 13, 17, 22, 28, 46, 55, 64, 75, 86, 95, 110, 130, 170]
+			}
+		},
+		{
+			"id": "ail",
+			"gameId": 0,
+			"faceId": 40,
+			"name": "Eileen",
+			"nameStringId": 1,
+			"portrait": "/data/suikoden/suikoden-1/portraits/000.png",
+			"rune": {
+				"id": 6,
+				"name": "Earth Rune",
+				"description": "Allows the bearer to use Earth magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 15,
+				"power": 9,
+				"skill": 12,
+				"defense": 11,
+				"speed": 15,
+				"magic": 17,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 2,
+				"skill": 4,
+				"defense": 2,
+				"speed": 6,
+				"magic": 7,
+				"luck": 5
+			},
+			"hpGrowthType": 2,
+			"rawGrowthTypes": [2, 4, 2, 6, 7, 5, 3],
+			"weapon": {
+				"id": 17,
+				"range": "L",
+				"names": ["Darts", "Ruby Darts", "Crystal Darts"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "fri",
+			"gameId": 17,
+			"faceId": 56,
+			"name": "Flik",
+			"nameStringId": 17,
+			"portrait": "/data/suikoden/suikoden-1/portraits/017.png",
+			"rune": {
+				"id": 5,
+				"name": "Lightning Rune",
+				"description": "Allows the bearer to use Lightning magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 17,
+				"skill": 16,
+				"defense": 13,
+				"speed": 16,
+				"magic": 15,
+				"luck": 14
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 6,
+				"defense": 4,
+				"speed": 6,
+				"magic": 5,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 6, 4, 6, 5, 4, 5],
+			"weapon": {
+				"id": 11,
+				"range": "S",
+				"names": ["Odessa", "Odessa+", "Odessa++"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "fuu",
+			"gameId": 65,
+			"faceId": 59,
+			"name": "Fu Su Lu",
+			"nameStringId": 20,
+			"portrait": "/data/suikoden/suikoden-1/portraits/065.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 35,
+				"power": 30,
+				"skill": 5,
+				"defense": 22,
+				"speed": 3,
+				"magic": 1,
+				"luck": 2
+			},
+			"growthTypes": {
+				"power": 8,
+				"skill": 1,
+				"defense": 6,
+				"speed": 1,
+				"magic": 0,
+				"luck": 1
+			},
+			"hpGrowthType": 8,
+			"rawGrowthTypes": [8, 1, 6, 1, 0, 1, 8],
+			"weapon": {
+				"id": 49,
+				"range": "S",
+				"names": ["Twin Axes", "Twin Great Axes", "Twin Battle Axes"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "fuk",
+			"gameId": 18,
+			"faceId": 57,
+			"name": "Fukien",
+			"nameStringId": 18,
+			"portrait": "/data/suikoden/suikoden-1/portraits/018.png",
+			"rune": {
+				"id": 7,
+				"name": "Resurrection Rune",
+				"description": "Allows the bearer to use Resurrection magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 8,
+				"skill": 12,
+				"defense": 9,
+				"speed": 12,
+				"magic": 10,
+				"luck": 20
+			},
+			"growthTypes": {
+				"power": 2,
+				"skill": 3,
+				"defense": 4,
+				"speed": 4,
+				"magic": 6,
+				"luck": 5
+			},
+			"hpGrowthType": 2,
+			"rawGrowthTypes": [2, 3, 4, 4, 6, 5, 3],
+			"weapon": {
+				"id": 27,
+				"range": "S",
+				"names": ["Punishment", "Righteous Vengeance", "Divine Retribution"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "fma",
+			"gameId": 55,
+			"faceId": 55,
+			"name": "Fuma",
+			"nameStringId": 16,
+			"portrait": "/data/suikoden/suikoden-1/portraits/055.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 17,
+				"power": 14,
+				"skill": 16,
+				"defense": 11,
+				"speed": 17,
+				"magic": 5,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 5,
+				"speed": 6,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 5, 6, 1, 3, 3],
+			"weapon": {
+				"id": 53,
+				"range": "L",
+				"names": ["Shuriken", "Super Shuriken", "Ultra Shuriken"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "fut",
+			"gameId": 19,
+			"faceId": 58,
+			"name": "Futch",
+			"nameStringId": 19,
+			"portrait": "/data/suikoden/suikoden-1/portraits/019.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 14,
+				"skill": 13,
+				"defense": 12,
+				"speed": 17,
+				"magic": 10,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 6,
+				"magic": 2,
+				"luck": 6
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 6, 2, 6, 3],
+			"weapon": {
+				"id": 28,
+				"range": "M",
+				"names": ["Berserker", "Sigmund", "Sigurd"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "gen",
+			"gameId": 20,
+			"faceId": 60,
+			"name": "Gen",
+			"nameStringId": 21,
+			"portrait": "/data/suikoden/suikoden-1/portraits/020.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 27,
+				"power": 19,
+				"skill": 13,
+				"defense": 17,
+				"speed": 15,
+				"magic": 2,
+				"luck": 18
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 5,
+				"defense": 4,
+				"speed": 4,
+				"magic": 2,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 5, 4, 4, 2, 4, 5],
+			"weapon": {
+				"id": 22,
+				"range": "S",
+				"names": ["Light Steel Saw", "Regular Steel Saw", "Heavy Steel Saw"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "grn",
+			"gameId": 49,
+			"faceId": 64,
+			"name": "Glenshiel",
+			"nameStringId": 25,
+			"portrait": "/data/suikoden/suikoden-1/portraits/049.png",
+			"rune": {
+				"id": 31,
+				"name": "Thunder Rune",
+				"description": "Allows the bearer to use advanced Lightning magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 21,
+				"power": 14,
+				"skill": 12,
+				"defense": 16,
+				"speed": 12,
+				"magic": 15,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 5,
+				"magic": 6,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 5, 6, 3, 4],
+			"weapon": {
+				"id": 43,
+				"range": "S",
+				"names": ["Lightning Sword", "Thunderbolt Sword", "True Thunderbolt Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "gon",
+			"gameId": 80,
+			"faceId": 61,
+			"name": "Gon",
+			"nameStringId": 22,
+			"portrait": "/data/suikoden/suikoden-1/portraits/080.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 17,
+				"power": 13,
+				"skill": 14,
+				"defense": 16,
+				"speed": 11,
+				"magic": 12,
+				"luck": 27
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 4,
+				"defense": 5,
+				"speed": 3,
+				"magic": 2,
+				"luck": 8
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 4, 5, 3, 2, 8, 3],
+			"weapon": {
+				"id": 50,
+				"range": "S",
+				"names": ["Sword", "Cool Sword", "Very Cool Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "gre",
+			"gameId": 2,
+			"faceId": 62,
+			"name": "Gremio",
+			"nameStringId": 23,
+			"portrait": "/data/suikoden/suikoden-1/portraits/002.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 22,
+				"power": 17,
+				"skill": 12,
+				"defense": 16,
+				"speed": 10,
+				"magic": 7,
+				"luck": 10
+			},
+			"growthTypes": {
+				"power": 13,
+				"skill": 5,
+				"defense": 6,
+				"speed": 3,
+				"magic": 2,
+				"luck": 5
+			},
+			"hpGrowthType": 13,
+			"rawGrowthTypes": [13, 5, 6, 3, 2, 5, 5],
+			"weapon": {
+				"id": 2,
+				"range": "M",
+				"names": ["Broad Axe", "Bronze Broad Axe", "Axe of the Oath"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "gri",
+			"gameId": 42,
+			"faceId": 63,
+			"name": "Griffith",
+			"nameStringId": 24,
+			"portrait": "/data/suikoden/suikoden-1/portraits/042.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 21,
+				"power": 15,
+				"skill": 12,
+				"defense": 16,
+				"speed": 12,
+				"magic": 11,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 3,
+				"defense": 4,
+				"speed": 3,
+				"magic": 2,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 3, 4, 3, 2, 3, 4],
+			"weapon": {
+				"id": 35,
+				"range": "S",
+				"names": ["Black Sword", "Black Longsword", "Black Greatsword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "hel",
+			"gameId": 59,
+			"faceId": 66,
+			"name": "Hellion",
+			"nameStringId": 27,
+			"portrait": "/data/suikoden/suikoden-1/portraits/059.png",
+			"rune": {
+				"id": 30,
+				"name": "Mother Earth Rune",
+				"description": "Allows the bearer to use advanced Earth magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 2,
+				"skill": 2,
+				"defense": 5,
+				"speed": 4,
+				"magic": 23,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 1,
+				"skill": 1,
+				"defense": 3,
+				"speed": 3,
+				"magic": 7,
+				"luck": 4
+			},
+			"hpGrowthType": 1,
+			"rawGrowthTypes": [1, 1, 3, 3, 7, 4, 2],
+			"weapon": {
+				"id": 67,
+				"range": "S",
+				"names": ["Land Rod", "Earth Rod", "Gaia Rod"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "shu",
+			"gameId": 8,
+			"faceId": 105,
+			"name": "Hero",
+			"nameStringId": 66,
+			"portrait": "/data/suikoden/suikoden-1/portraits/008.png",
+			"rune": {
+				"id": 1,
+				"name": "Soul Eater",
+				"description": "A True Rune whose powers awaken as the story progresses.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 17,
+				"power": 13,
+				"skill": 22,
+				"defense": 18,
+				"speed": 15,
+				"magic": 12,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 7,
+				"defense": 5,
+				"speed": 7,
+				"magic": 6,
+				"luck": 6
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 7, 5, 7, 6, 6, 5],
+			"weapon": {
+				"id": 1,
+				"range": "M",
+				"names": ["Wolf Fang Staff", "Dragon Fang Staff", "Heavenly Fang Staff"],
+				"nameLevels": [5, 12],
+				"attack": [5, 7, 9, 12, 20, 25, 32, 39, 47, 57, 68, 91, 103, 117, 136, 158]
+			}
+		},
+		{
+			"id": "hic",
+			"gameId": 63,
+			"faceId": 67,
+			"name": "Hix",
+			"nameStringId": 28,
+			"portrait": "/data/suikoden/suikoden-1/portraits/063.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 17,
+				"skill": 15,
+				"defense": 13,
+				"speed": 16,
+				"magic": 9,
+				"luck": 21
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"speed": 5,
+				"magic": 3,
+				"luck": 7
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 4, 5, 3, 7, 5],
+			"weapon": {
+				"id": 31,
+				"range": "S",
+				"names": ["Tengaar", "Tengaar+", "Tengaar++"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "haf",
+			"gameId": 21,
+			"faceId": 65,
+			"name": "Humphrey",
+			"nameStringId": 26,
+			"portrait": "/data/suikoden/suikoden-1/portraits/021.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 35,
+				"power": 22,
+				"skill": 15,
+				"defense": 19,
+				"speed": 7,
+				"magic": 2,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 7,
+				"speed": 2,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 7, 2, 1, 3, 8],
+			"weapon": {
+				"id": 10,
+				"range": "S",
+				"names": ["Masamune", "Murasame", "Masamune"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "jup",
+			"gameId": 39,
+			"faceId": 68,
+			"name": "Juppo",
+			"nameStringId": 29,
+			"portrait": "/data/suikoden/suikoden-1/portraits/039.png",
+			"rune": {
+				"id": 12,
+				"name": "Gadget Rune",
+				"description": "Deals 1.5× damage.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 9,
+				"skill": 21,
+				"defense": 15,
+				"speed": 13,
+				"magic": 17,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 7,
+				"defense": 4,
+				"speed": 4,
+				"magic": 4,
+				"luck": 6
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 7, 4, 4, 4, 6, 4],
+			"weapon": {
+				"id": 19,
+				"range": "L",
+				"names": ["Gear", "Iron Gear", "Metal Gear"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "kag",
+			"gameId": 22,
+			"faceId": 69,
+			"name": "Kage",
+			"nameStringId": 30,
+			"portrait": "/data/suikoden/suikoden-1/portraits/022.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 17,
+				"defense": 11,
+				"speed": 21,
+				"magic": 9,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 6,
+				"defense": 5,
+				"speed": 7,
+				"magic": 3,
+				"luck": 3
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 6, 5, 7, 3, 3, 4],
+			"weapon": {
+				"id": 44,
+				"range": "L",
+				"names": ["First Sword", "Second Sword", "Third Sword"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "kai",
+			"gameId": 91,
+			"faceId": 70,
+			"name": "Kai",
+			"nameStringId": 31,
+			"portrait": "/data/suikoden/suikoden-1/portraits/091.png",
+			"rune": {
+				"id": 18,
+				"name": "Haziness Rune",
+				"description": "Lowers the enemy's hit rate.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 19,
+				"skill": 15,
+				"defense": 16,
+				"speed": 15,
+				"magic": 3,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 4,
+				"speed": 2,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 4, 2, 1, 3, 5],
+			"weapon": {
+				"id": 63,
+				"range": "M",
+				"names": ["Pilgrim's Staff", "Subjugation Staff", "Exorcist's Staff"],
+				"nameLevels": [5, 12],
+				"attack": [5, 7, 9, 12, 20, 25, 32, 39, 47, 57, 68, 91, 103, 117, 136, 158]
+			}
+		},
+		{
+			"id": "cam",
+			"gameId": 67,
+			"faceId": 47,
+			"name": "Kamandol",
+			"nameStringId": 8,
+			"portrait": "/data/suikoden/suikoden-1/portraits/067.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 11,
+				"skill": 21,
+				"defense": 9,
+				"speed": 11,
+				"magic": 8,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 7,
+				"defense": 2,
+				"speed": 3,
+				"magic": 3,
+				"luck": 2
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 7, 2, 3, 3, 2, 5],
+			"weapon": {
+				"id": 23,
+				"range": "S",
+				"names": ["Iron Rod", "Master Rod", "Rod of Hermes"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "kna",
+			"gameId": 43,
+			"faceId": 76,
+			"name": "Kanak",
+			"nameStringId": 37,
+			"portrait": "/data/suikoden/suikoden-1/portraits/043.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 25,
+				"power": 14,
+				"skill": 15,
+				"defense": 13,
+				"speed": 17,
+				"magic": 1,
+				"luck": 3
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"speed": 6,
+				"magic": 0,
+				"luck": 2
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 4, 6, 0, 2, 5],
+			"weapon": {
+				"id": 48,
+				"range": "M",
+				"names": ["Chain-Sickle", "Iron Chain-Sickle", "Bronze Chain-Sickle"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "csi",
+			"gameId": 16,
+			"faceId": 53,
+			"name": "Kasim",
+			"nameStringId": 14,
+			"portrait": "/data/suikoden/suikoden-1/portraits/016.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 23,
+				"skill": 13,
+				"defense": 17,
+				"speed": 9,
+				"magic": 5,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 7,
+				"skill": 4,
+				"defense": 6,
+				"speed": 3,
+				"magic": 1,
+				"luck": 2
+			},
+			"hpGrowthType": 7,
+			"rawGrowthTypes": [7, 4, 6, 3, 1, 2, 5],
+			"weapon": {
+				"id": 36,
+				"range": "S",
+				"names": ["Moonlight", "Blue Moonlight", "Emerald Moonlight"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "kas",
+			"gameId": 23,
+			"faceId": 72,
+			"name": "Kasumi",
+			"nameStringId": 33,
+			"portrait": "/data/suikoden/suikoden-1/portraits/023.png",
+			"rune": {
+				"id": 9,
+				"name": "Shrike Rune",
+				"description": "Deals 2× damage.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 16,
+				"skill": 19,
+				"defense": 13,
+				"speed": 24,
+				"magic": 13,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"speed": 8,
+				"magic": 4,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 6, 4, 8, 4, 3, 5],
+			"weapon": {
+				"id": 25,
+				"range": "L",
+				"names": ["Sakura", "Sakura Scattering", "Sakura Reborn"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "kes",
+			"gameId": 40,
+			"faceId": 73,
+			"name": "Kessler",
+			"nameStringId": 34,
+			"portrait": "/data/suikoden/suikoden-1/portraits/040.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 15,
+				"skill": 16,
+				"defense": 13,
+				"speed": 12,
+				"magic": 10,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"speed": 3,
+				"magic": 2,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 4, 3, 2, 3, 5],
+			"weapon": {
+				"id": 12,
+				"range": "M",
+				"names": ["Axe", "Battle Axe", "Ogre Axe"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "kib",
+			"gameId": 45,
+			"faceId": 74,
+			"name": "Kimberly",
+			"nameStringId": 35,
+			"portrait": "/data/suikoden/suikoden-1/portraits/045.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 13,
+				"skill": 19,
+				"defense": 11,
+				"speed": 21,
+				"magic": 11,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"speed": 5,
+				"magic": 2,
+				"luck": 5
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 6, 4, 5, 2, 5, 6],
+			"weapon": {
+				"id": 24,
+				"range": "S",
+				"names": ["Chef's Knife", "Vegetable Cleaver", "Sashimi Knife"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "krk",
+			"gameId": 81,
+			"faceId": 78,
+			"name": "Kirke",
+			"nameStringId": 39,
+			"portrait": "/data/suikoden/suikoden-1/portraits/081.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 14,
+				"skill": 17,
+				"defense": 13,
+				"speed": 12,
+				"magic": 10,
+				"luck": 2
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 4,
+				"speed": 3,
+				"magic": 2,
+				"luck": 0
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 4, 3, 2, 0, 4],
+			"weapon": {
+				"id": 60,
+				"range": "S",
+				"names": ["Tower", "Death", "Judgment"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "kil",
+			"gameId": 4,
+			"faceId": 75,
+			"name": "Kirkis",
+			"nameStringId": 36,
+			"portrait": "/data/suikoden/suikoden-1/portraits/004.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 21,
+				"defense": 12,
+				"speed": 15,
+				"magic": 11,
+				"luck": 12
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 8,
+				"defense": 5,
+				"speed": 6,
+				"magic": 5,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 8, 5, 6, 5, 3, 4],
+			"weapon": {
+				"id": 20,
+				"range": "L",
+				"names": ["Light Bow", "Shining Bow", "Elfin Bow"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "cro",
+			"gameId": 74,
+			"faceId": 51,
+			"name": "Kreutz",
+			"nameStringId": 12,
+			"portrait": "/data/suikoden/suikoden-1/portraits/074.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 27,
+				"power": 19,
+				"skill": 17,
+				"defense": 18,
+				"speed": 3,
+				"magic": 2,
+				"luck": 10
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 6,
+				"speed": 1,
+				"magic": 1,
+				"luck": 1
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 6, 1, 1, 1, 5],
+			"weapon": {
+				"id": 59,
+				"range": "S",
+				"names": ["Denta", "Great Denta", "Kamuy"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "cri",
+			"gameId": 15,
+			"faceId": 50,
+			"name": "Krin",
+			"nameStringId": 11,
+			"portrait": "/data/suikoden/suikoden-1/portraits/015.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 13,
+				"power": 3,
+				"skill": 12,
+				"defense": 2,
+				"speed": 25,
+				"magic": 4,
+				"luck": 6
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 6,
+				"defense": 2,
+				"speed": 8,
+				"magic": 1,
+				"luck": 1
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 6, 2, 8, 1, 1, 2],
+			"weapon": {
+				"id": 18,
+				"range": "L",
+				"names": ["Needle", "Golden Needle", "Heavyweight Needle"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "cob",
+			"gameId": 14,
+			"faceId": 48,
+			"name": "Kuromimi",
+			"nameStringId": 9,
+			"portrait": "/data/suikoden/suikoden-1/portraits/014.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 18,
+				"power": 15,
+				"skill": 12,
+				"defense": 12,
+				"speed": 9,
+				"magic": 5,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 5,
+				"magic": 2,
+				"luck": 5
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 5, 2, 5, 5],
+			"weapon": {
+				"id": 41,
+				"range": "S",
+				"names": ["Sword", "Good Sword", "Really Good Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "kwa",
+			"gameId": 25,
+			"faceId": 79,
+			"name": "Kwanda",
+			"nameStringId": 40,
+			"portrait": "/data/suikoden/suikoden-1/portraits/025.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 18,
+				"skill": 9,
+				"defense": 25,
+				"speed": 5,
+				"magic": 3,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 8,
+				"speed": 2,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 8, 2, 1, 3, 6],
+			"weapon": {
+				"id": 32,
+				"range": "M",
+				"names": ["Merak Axe", "Dubhe Axe", "Alkaid Axe"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "leo",
+			"gameId": 41,
+			"faceId": 80,
+			"name": "Leonardo",
+			"nameStringId": 41,
+			"portrait": "/data/suikoden/suikoden-1/portraits/041.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 17,
+				"skill": 7,
+				"defense": 13,
+				"speed": 15,
+				"magic": 5,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 4,
+				"speed": 4,
+				"magic": 1,
+				"luck": 1
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 4, 4, 1, 1, 6],
+			"weapon": {
+				"id": 47,
+				"range": "M",
+				"names": ["Horse-Slayer Axe", "Iron Horse-Slayer Axe", "Great Horse-Slayer Axe"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "rep",
+			"gameId": 30,
+			"faceId": 98,
+			"name": "Lepant",
+			"nameStringId": 59,
+			"portrait": "/data/suikoden/suikoden-1/portraits/030.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 21,
+				"skill": 18,
+				"defense": 16,
+				"speed": 11,
+				"magic": 12,
+				"luck": 9
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 4,
+				"speed": 4,
+				"magic": 3,
+				"luck": 4
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 4, 4, 3, 4, 5],
+			"weapon": {
+				"id": 16,
+				"range": "S",
+				"names": ["Kirinji", "Kirinji 2", "Kirinji 3"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "res",
+			"gameId": 102,
+			"faceId": 99,
+			"name": "Lester",
+			"nameStringId": 60,
+			"portrait": "/data/suikoden/suikoden-1/portraits/102.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 14,
+				"power": 17,
+				"skill": 18,
+				"defense": 13,
+				"speed": 14,
+				"magic": 6,
+				"luck": 10
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 4,
+				"defense": 3,
+				"speed": 5,
+				"magic": 1,
+				"luck": 5
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 4, 3, 5, 1, 5, 2],
+			"weapon": {
+				"id": 69,
+				"range": "M",
+				"names": ["Pan", "Pot", "Wok"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "ryk",
+			"gameId": 7,
+			"faceId": 101,
+			"name": "Liukan",
+			"nameStringId": 62,
+			"portrait": "/data/suikoden/suikoden-1/portraits/007.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 9,
+				"skill": 18,
+				"defense": 7,
+				"speed": 11,
+				"magic": 13,
+				"luck": 16
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 7,
+				"defense": 3,
+				"speed": 4,
+				"magic": 3,
+				"luck": 5
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 7, 3, 4, 3, 5, 3],
+			"weapon": {
+				"id": 21,
+				"range": "S",
+				"names": ["Cane", "Oak Cane", "Ebony Cane"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "ror",
+			"gameId": 47,
+			"faceId": 100,
+			"name": "Lorelai",
+			"nameStringId": 61,
+			"portrait": "/data/suikoden/suikoden-1/portraits/047.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 17,
+				"skill": 25,
+				"defense": 13,
+				"speed": 9,
+				"magic": 7,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 7,
+				"defense": 4,
+				"speed": 3,
+				"magic": 2,
+				"luck": 2
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 7, 4, 3, 2, 2, 4],
+			"weapon": {
+				"id": 54,
+				"range": "L",
+				"names": ["Short Bow", "Silver Bow", "Magic Bow"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "lot",
+			"gameId": 56,
+			"faceId": 81,
+			"name": "Lotte",
+			"nameStringId": 42,
+			"portrait": "/data/suikoden/suikoden-1/portraits/056.png",
+			"rune": {
+				"id": 6,
+				"name": "Earth Rune",
+				"description": "Allows the bearer to use Earth magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 12,
+				"skill": 14,
+				"defense": 13,
+				"speed": 16,
+				"magic": 18,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 4,
+				"defense": 3,
+				"speed": 5,
+				"magic": 6,
+				"luck": 4
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 4, 3, 5, 6, 4, 3],
+			"weapon": {
+				"id": 52,
+				"range": "S",
+				"names": ["Silver Rod", "Moon Rod", "Star Rod"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "luk",
+			"gameId": 26,
+			"faceId": 83,
+			"name": "Luc",
+			"nameStringId": 44,
+			"portrait": "/data/suikoden/suikoden-1/portraits/026.png",
+			"rune": {
+				"id": 4,
+				"name": "Wind Rune",
+				"description": "Allows the bearer to use Wind magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 13,
+				"power": 3,
+				"skill": 7,
+				"defense": 2,
+				"speed": 16,
+				"magic": 27,
+				"luck": 6
+			},
+			"growthTypes": {
+				"power": 0,
+				"skill": 5,
+				"defense": 1,
+				"speed": 5,
+				"magic": 8,
+				"luck": 1
+			},
+			"hpGrowthType": 0,
+			"rawGrowthTypes": [0, 5, 1, 5, 8, 1, 2],
+			"weapon": {
+				"id": 15,
+				"range": "S",
+				"names": ["Wind Rod", "Gale Rod", "Gust Rod"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "maa",
+			"gameId": 70,
+			"faceId": 84,
+			"name": "Maas",
+			"nameStringId": 45,
+			"portrait": "/data/suikoden/suikoden-1/portraits/070.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 15,
+				"defense": 14,
+				"speed": 12,
+				"magic": 10,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"speed": 4,
+				"magic": 2,
+				"luck": 4
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 5, 4, 4, 2, 4, 4],
+			"weapon": {
+				"id": 70,
+				"range": "M",
+				"names": ["Wooden Hammer", "Stone Hammer", "Rock Hammer"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "mes",
+			"gameId": 71,
+			"faceId": 86,
+			"name": "Mace",
+			"nameStringId": 47,
+			"portrait": "/data/suikoden/suikoden-1/portraits/071.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 27,
+				"power": 16,
+				"skill": 21,
+				"defense": 17,
+				"speed": 13,
+				"magic": 10,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 6,
+				"defense": 6,
+				"speed": 5,
+				"magic": 3,
+				"luck": 5
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 6, 6, 5, 3, 5, 3],
+			"weapon": {
+				"id": 73,
+				"range": "M",
+				"names": ["Silver Hammer", "Gold Hammer", "Platinum Hammer"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "mis",
+			"gameId": 69,
+			"faceId": 88,
+			"name": "Meese",
+			"nameStringId": 49,
+			"portrait": "/data/suikoden/suikoden-1/portraits/069.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 15,
+				"defense": 14,
+				"speed": 12,
+				"magic": 10,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"speed": 4,
+				"magic": 2,
+				"luck": 4
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 5, 4, 4, 2, 4, 4],
+			"weapon": {
+				"id": 71,
+				"range": "M",
+				"names": ["Carbon Hammer", "Chrome Hammer", "Tin Hammer"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "meg",
+			"gameId": 76,
+			"faceId": 85,
+			"name": "Meg",
+			"nameStringId": 46,
+			"portrait": "/data/suikoden/suikoden-1/portraits/076.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 11,
+				"skill": 17,
+				"defense": 13,
+				"speed": 12,
+				"magic": 9,
+				"luck": 25
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 5,
+				"defense": 4,
+				"speed": 4,
+				"magic": 3,
+				"luck": 8
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 5, 4, 4, 3, 8, 3],
+			"weapon": {
+				"id": 61,
+				"range": "L",
+				"names": ["Dagger", "Assassin's Dagger", "Silver Dagger"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "mri",
+			"gameId": 29,
+			"faceId": 91,
+			"name": "Milia",
+			"nameStringId": 52,
+			"portrait": "/data/suikoden/suikoden-1/portraits/029.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 27,
+				"power": 18,
+				"skill": 12,
+				"defense": 14,
+				"speed": 9,
+				"magic": 3,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 6,
+				"speed": 3,
+				"magic": 1,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 6, 3, 1, 4, 5],
+			"weapon": {
+				"id": 29,
+				"range": "M",
+				"names": ["Valkyrie", "Valhalla", "Brunhild"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "mil",
+			"gameId": 28,
+			"faceId": 87,
+			"name": "Milich",
+			"nameStringId": 48,
+			"portrait": "/data/suikoden/suikoden-1/portraits/028.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 17,
+				"skill": 15,
+				"defense": 17,
+				"speed": 16,
+				"magic": 20,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 4,
+				"magic": 6,
+				"luck": 1
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 4, 6, 1, 5],
+			"weapon": {
+				"id": 34,
+				"range": "S",
+				"names": ["Rosage", "Marguerite", "Orchidée"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "myi",
+			"gameId": 61,
+			"faceId": 93,
+			"name": "Mina",
+			"nameStringId": 54,
+			"portrait": "/data/suikoden/suikoden-1/portraits/061.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 6,
+				"skill": 13,
+				"defense": 11,
+				"speed": 15,
+				"magic": 17,
+				"luck": 22
+			},
+			"growthTypes": {
+				"power": 2,
+				"skill": 4,
+				"defense": 4,
+				"speed": 4,
+				"magic": 6,
+				"luck": 6
+			},
+			"hpGrowthType": 2,
+			"rawGrowthTypes": [2, 4, 4, 4, 6, 6, 3],
+			"weapon": {
+				"id": 57,
+				"range": "S",
+				"names": ["Charming Shawl", "Stunning Shawl", "Mesmerizing Shawl"],
+				"nameLevels": [5, 12],
+				"attack": [5, 7, 9, 12, 20, 25, 32, 39, 47, 57, 68, 91, 103, 117, 136, 158]
+			}
+		},
+		{
+			"id": "muu",
+			"gameId": 72,
+			"faceId": 92,
+			"name": "Moose",
+			"nameStringId": 53,
+			"portrait": "/data/suikoden/suikoden-1/portraits/072.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 15,
+				"defense": 14,
+				"speed": 12,
+				"magic": 10,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 6,
+				"defense": 4,
+				"speed": 4,
+				"magic": 2,
+				"luck": 4
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 6, 4, 4, 2, 4, 4],
+			"weapon": {
+				"id": 72,
+				"range": "M",
+				"names": ["Brass Hammer", "Bronze Hammer", "Copper Hammer"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "moh",
+			"gameId": 52,
+			"faceId": 89,
+			"name": "Morgan",
+			"nameStringId": 50,
+			"portrait": "/data/suikoden/suikoden-1/portraits/052.png",
+			"rune": {
+				"id": 16,
+				"name": "Counter Rune",
+				"description": "Increases the bearer's counterattack rate.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 19,
+				"skill": 9,
+				"defense": 16,
+				"speed": 7,
+				"magic": 1,
+				"luck": 12
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 5,
+				"speed": 2,
+				"magic": 0,
+				"luck": 1
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 5, 2, 0, 1, 5],
+			"weapon": {
+				"id": 55,
+				"range": "S",
+				"names": ["Talons", "Hooked Talons", "Hawk Talons"],
+				"nameLevels": [8, 16],
+				"attack": [6, 8, 10, 13, 17, 22, 28, 46, 55, 64, 75, 86, 95, 110, 130, 170]
+			}
+		},
+		{
+			"id": "mos",
+			"gameId": 5,
+			"faceId": 90,
+			"name": "Mose",
+			"nameStringId": 51,
+			"portrait": "/data/suikoden/suikoden-1/portraits/005.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 15,
+				"skill": 16,
+				"defense": 13,
+				"speed": 12,
+				"magic": 10,
+				"luck": 17
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 5,
+				"defense": 5,
+				"speed": 4,
+				"magic": 1,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 5, 5, 4, 1, 3, 6],
+			"weapon": {
+				"id": 26,
+				"range": "M",
+				"names": ["Aluminum Hammer", "Titanium Hammer", "Iron Hammer"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "ode",
+			"gameId": 109,
+			"faceId": 94,
+			"name": "Odessa",
+			"nameStringId": 55,
+			"portrait": "/data/suikoden/suikoden-1/portraits/109.png",
+			"rune": {
+				"id": 4,
+				"name": "Wind Rune",
+				"description": "Allows the bearer to use Wind magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 13,
+				"skill": 21,
+				"defense": 12,
+				"speed": 18,
+				"magic": 10,
+				"luck": 18
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 8,
+				"defense": 5,
+				"speed": 8,
+				"magic": 7,
+				"luck": 6
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 8, 5, 8, 7, 6, 5],
+			"weapon": {
+				"id": 78,
+				"range": "L",
+				"names": ["Iron Bow", "Iron Bow", "Iron Bow"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "pan",
+			"gameId": 6,
+			"faceId": 95,
+			"name": "Pahn",
+			"nameStringId": 56,
+			"portrait": "/data/suikoden/suikoden-1/portraits/006.png",
+			"rune": {
+				"id": 8,
+				"name": "Boar Rune",
+				"description": "Deals 2× damage, but leaves the user unbalanced.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 25,
+				"power": 25,
+				"skill": 17,
+				"defense": 18,
+				"speed": 10,
+				"magic": 3,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 7,
+				"skill": 5,
+				"defense": 6,
+				"speed": 2,
+				"magic": 0,
+				"luck": 4
+			},
+			"hpGrowthType": 7,
+			"rawGrowthTypes": [7, 5, 6, 2, 0, 4, 6],
+			"weapon": {
+				"id": 3,
+				"range": "S",
+				"names": ["Super Claws", "Mega Claws", "Ultra Claws"],
+				"nameLevels": [8, 16],
+				"attack": [6, 8, 10, 13, 17, 22, 28, 46, 55, 64, 75, 86, 95, 110, 130, 170]
+			}
+		},
+		{
+			"id": "psu",
+			"gameId": 107,
+			"faceId": 96,
+			"name": "Pesmerga",
+			"nameStringId": 57,
+			"portrait": "/data/suikoden/suikoden-1/portraits/107.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 22,
+				"skill": 7,
+				"defense": 17,
+				"speed": 6,
+				"magic": 3,
+				"luck": 1
+			},
+			"growthTypes": {
+				"power": 8,
+				"skill": 2,
+				"defense": 6,
+				"speed": 3,
+				"magic": 1,
+				"luck": 0
+			},
+			"hpGrowthType": 8,
+			"rawGrowthTypes": [8, 2, 6, 3, 1, 0, 6],
+			"weapon": {
+				"id": 75,
+				"range": "S",
+				"names": ["Crimson", "Death Crimson", "King Crimson"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "qin",
+			"gameId": 68,
+			"faceId": 97,
+			"name": "Quincy",
+			"nameStringId": 58,
+			"portrait": "/data/suikoden/suikoden-1/portraits/068.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 13,
+				"skill": 27,
+				"defense": 16,
+				"speed": 13,
+				"magic": 5,
+				"luck": 14
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 8,
+				"defense": 5,
+				"speed": 5,
+				"magic": 1,
+				"luck": 5
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 8, 5, 5, 1, 5, 4],
+			"weapon": {
+				"id": 56,
+				"range": "L",
+				"names": ["Lightning", "Thunderbolt", "Divine Thunderbolt"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "bel",
+			"gameId": 13,
+			"faceId": 45,
+			"name": "Ronnie Bell",
+			"nameStringId": 6,
+			"portrait": "/data/suikoden/suikoden-1/portraits/013.png",
+			"rune": {
+				"id": 11,
+				"name": "Blaze Rune",
+				"description": "Deals 2× damage.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 17,
+				"skill": 13,
+				"defense": 16,
+				"speed": 9,
+				"magic": 1,
+				"luck": 7
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 4,
+				"defense": 6,
+				"speed": 4,
+				"magic": 0,
+				"luck": 3
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 4, 6, 4, 0, 3, 5],
+			"weapon": {
+				"id": 40,
+				"range": "S",
+				"names": ["Claws", "Tiger Claws", "Dragon Claws"],
+				"nameLevels": [8, 16],
+				"attack": [6, 8, 10, 13, 17, 22, 28, 46, 55, 64, 75, 86, 95, 110, 130, 170]
+			}
+		},
+		{
+			"id": "lub",
+			"gameId": 51,
+			"faceId": 82,
+			"name": "Rubi",
+			"nameStringId": 43,
+			"portrait": "/data/suikoden/suikoden-1/portraits/051.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 14,
+				"skill": 13,
+				"defense": 12,
+				"speed": 17,
+				"magic": 18,
+				"luck": 1
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 6,
+				"defense": 4,
+				"speed": 6,
+				"magic": 6,
+				"luck": 0
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 6, 4, 6, 6, 0, 4],
+			"weapon": {
+				"id": 51,
+				"range": "L",
+				"names": ["Bow of Vritra", "Bow of Garuda", "Bow of Asura"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "sas",
+			"gameId": 95,
+			"faceId": 102,
+			"name": "Sansuke",
+			"nameStringId": 63,
+			"portrait": "/data/suikoden/suikoden-1/portraits/095.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 11,
+				"skill": 13,
+				"defense": 15,
+				"speed": 12,
+				"magic": 4,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 5,
+				"defense": 5,
+				"speed": 4,
+				"magic": 1,
+				"luck": 4
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 5, 5, 4, 1, 4, 4],
+			"weapon": {
+				"id": 66,
+				"range": "S",
+				"names": ["Saw", "Long Saw", "Giant Saw"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "sei",
+			"gameId": 54,
+			"faceId": 103,
+			"name": "Sarah",
+			"nameStringId": 64,
+			"portrait": "/data/suikoden/suikoden-1/portraits/054.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 17,
+				"skill": 11,
+				"defense": 19,
+				"speed": 13,
+				"magic": 16,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 3,
+				"defense": 5,
+				"speed": 3,
+				"magic": 4,
+				"luck": 2
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 3, 5, 3, 4, 2, 4],
+			"weapon": {
+				"id": 62,
+				"range": "L",
+				"names": ["Throwing Knife", "Razor Knife", "Incisor Knife"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "sel",
+			"gameId": 92,
+			"faceId": 104,
+			"name": "Sergei",
+			"nameStringId": 65,
+			"portrait": "/data/suikoden/suikoden-1/portraits/092.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 7,
+				"skill": 17,
+				"defense": 16,
+				"speed": 9,
+				"magic": 11,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 2,
+				"skill": 6,
+				"defense": 6,
+				"speed": 3,
+				"magic": 2,
+				"luck": 2
+			},
+			"hpGrowthType": 2,
+			"rawGrowthTypes": [2, 6, 6, 3, 2, 2, 4],
+			"weapon": {
+				"id": 65,
+				"range": "S",
+				"names": ["Wrench", "Iron Wrench", "Killer Wrench"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "syy",
+			"gameId": 62,
+			"faceId": 110,
+			"name": "Sheena",
+			"nameStringId": 71,
+			"portrait": "/data/suikoden/suikoden-1/portraits/062.png",
+			"rune": {
+				"id": 5,
+				"name": "Lightning Rune",
+				"description": "Allows the bearer to use Lightning magic.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 16,
+				"skill": 14,
+				"defense": 15,
+				"speed": 12,
+				"magic": 15,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 6,
+				"magic": 6,
+				"luck": 6
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 6, 6, 6, 4],
+			"weapon": {
+				"id": 45,
+				"range": "S",
+				"names": ["Rapier", "Épée", "Flamberge"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "sni",
+			"gameId": 10,
+			"faceId": 108,
+			"name": "Sonya",
+			"nameStringId": 69,
+			"portrait": "/data/suikoden/suikoden-1/portraits/010.png",
+			"rune": {
+				"id": 3,
+				"name": "Water Rune",
+				"description": "Allows the bearer to use Water magic.",
+				"removable": true
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 16,
+				"skill": 17,
+				"defense": 13,
+				"speed": 21,
+				"magic": 18,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 5,
+				"defense": 4,
+				"speed": 7,
+				"magic": 5,
+				"luck": 3
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 5, 4, 7, 5, 3, 4],
+			"weapon": {
+				"id": 37,
+				"range": "S",
+				"names": ["Blue", "Turquoise Blue", "Royal Blue"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "sta",
+			"gameId": 75,
+			"faceId": 109,
+			"name": "Stallion",
+			"nameStringId": 70,
+			"portrait": "/data/suikoden/suikoden-1/portraits/075.png",
+			"rune": {
+				"id": 33,
+				"name": "True Holy Rune",
+				"description": "Allows the party to move faster.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 14,
+				"skill": 9,
+				"defense": 13,
+				"speed": 19,
+				"magic": 10,
+				"luck": 13
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 6,
+				"defense": 5,
+				"speed": 8,
+				"magic": 4,
+				"luck": 4
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 6, 5, 8, 4, 4, 3],
+			"weapon": {
+				"id": 39,
+				"range": "L",
+				"names": ["Bow of Amrita", "Bow of Shiva", "Bow of Vishnu"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "sid",
+			"gameId": 31,
+			"faceId": 106,
+			"name": "Sydonia",
+			"nameStringId": 67,
+			"portrait": "/data/suikoden/suikoden-1/portraits/031.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 18,
+				"power": 17,
+				"skill": 22,
+				"defense": 9,
+				"speed": 22,
+				"magic": 7,
+				"luck": 5
+			},
+			"growthTypes": {
+				"power": 4,
+				"skill": 6,
+				"defense": 3,
+				"speed": 6,
+				"magic": 3,
+				"luck": 2
+			},
+			"hpGrowthType": 4,
+			"rawGrowthTypes": [4, 6, 3, 6, 3, 2, 4],
+			"weapon": {
+				"id": 9,
+				"range": "L",
+				"names": ["Comet Hammer", "Meteor Hammer", "Crescent Hammer"],
+				"nameLevels": [4, 10],
+				"attack": [6, 8, 11, 20, 25, 31, 35, 39, 45, 69, 78, 89, 99, 113, 128, 150]
+			}
+		},
+		{
+			"id": "sil",
+			"gameId": 9,
+			"faceId": 107,
+			"name": "Sylvina",
+			"nameStringId": 68,
+			"portrait": "/data/suikoden/suikoden-1/portraits/009.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 16,
+				"power": 9,
+				"skill": 13,
+				"defense": 8,
+				"speed": 15,
+				"magic": 17,
+				"luck": 22
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 5,
+				"defense": 4,
+				"speed": 6,
+				"magic": 5,
+				"luck": 6
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 5, 4, 6, 5, 6, 3],
+			"weapon": {
+				"id": 38,
+				"range": "L",
+				"names": ["Night Bow", "Moon Bow", "Elfin Bow"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "tai",
+			"gameId": 32,
+			"faceId": 111,
+			"name": "Tai Ho",
+			"nameStringId": 72,
+			"portrait": "/data/suikoden/suikoden-1/portraits/032.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 21,
+				"skill": 14,
+				"defense": 12,
+				"speed": 11,
+				"magic": 10,
+				"luck": 12
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 7,
+				"defense": 3,
+				"speed": 5,
+				"magic": 1,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 7, 3, 5, 1, 4, 5],
+			"weapon": {
+				"id": 13,
+				"range": "M",
+				"names": ["Satsuki", "Akemi", "Mizuki"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "ted",
+			"gameId": 108,
+			"faceId": 112,
+			"name": "Ted",
+			"nameStringId": 73,
+			"portrait": "/data/suikoden/suikoden-1/portraits/108.png",
+			"rune": {
+				"id": 32,
+				"name": "Soul Eater",
+				"description": "A True Rune whose powers awaken as the story progresses.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 18,
+				"power": 13,
+				"skill": 20,
+				"defense": 10,
+				"speed": 15,
+				"magic": 12,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 7,
+				"defense": 4,
+				"speed": 6,
+				"magic": 7,
+				"luck": 4
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 7, 4, 6, 7, 4, 4],
+			"weapon": {
+				"id": 77,
+				"range": "L",
+				"names": ["Iron Bow", "Iron Bow", "Iron Bow"],
+				"nameLevels": [6, 13],
+				"attack": [5, 7, 10, 14, 18, 35, 42, 48, 54, 63, 70, 81, 105, 117, 132, 155]
+			}
+		},
+		{
+			"id": "ten",
+			"gameId": 33,
+			"faceId": 113,
+			"name": "Tengaar",
+			"nameStringId": 74,
+			"portrait": "/data/suikoden/suikoden-1/portraits/033.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 19,
+				"power": 10,
+				"skill": 16,
+				"defense": 12,
+				"speed": 12,
+				"magic": 19,
+				"luck": 8
+			},
+			"growthTypes": {
+				"power": 3,
+				"skill": 6,
+				"defense": 4,
+				"speed": 5,
+				"magic": 7,
+				"luck": 2
+			},
+			"hpGrowthType": 3,
+			"rawGrowthTypes": [3, 6, 4, 5, 7, 2, 4],
+			"weapon": {
+				"id": 30,
+				"range": "L",
+				"names": ["Light Knife", "Ray Knife", "Shining Knife"],
+				"nameLevels": [7, 11],
+				"attack": [3, 5, 7, 10, 13, 17, 28, 33, 38, 44, 60, 70, 85, 100, 114, 130]
+			}
+		},
+		{
+			"id": "vre",
+			"gameId": 36,
+			"faceId": 115,
+			"name": "Valeria",
+			"nameStringId": 76,
+			"portrait": "/data/suikoden/suikoden-1/portraits/036.png",
+			"rune": {
+				"id": 10,
+				"name": "Falcon Rune",
+				"description": "Deals 3× damage.",
+				"removable": false
+			},
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 16,
+				"skill": 17,
+				"defense": 11,
+				"speed": 20,
+				"magic": 15,
+				"luck": 12
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 4,
+				"defense": 6,
+				"speed": 3,
+				"magic": 3,
+				"luck": 4
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 4, 6, 3, 3, 4, 5],
+			"weapon": {
+				"id": 33,
+				"range": "S",
+				"names": ["Star Sword", "Seven Star Sword", "Conqueror Star Sword"],
+				"nameLevels": [7, 13],
+				"attack": [5, 7, 9, 12, 16, 20, 33, 40, 48, 59, 70, 80, 102, 115, 134, 150]
+			}
+		},
+		{
+			"id": "bal",
+			"gameId": 12,
+			"faceId": 44,
+			"name": "Varkas",
+			"nameStringId": 5,
+			"portrait": "/data/suikoden/suikoden-1/portraits/012.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 30,
+				"power": 21,
+				"skill": 9,
+				"defense": 14,
+				"speed": 12,
+				"magic": 7,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 6,
+				"skill": 3,
+				"defense": 5,
+				"speed": 3,
+				"magic": 1,
+				"luck": 2
+			},
+			"hpGrowthType": 6,
+			"rawGrowthTypes": [6, 3, 5, 3, 1, 2, 6],
+			"weapon": {
+				"id": 8,
+				"range": "M",
+				"names": ["Lightning Axe", "Rockbreaker Axe", "Earthrender Axe"],
+				"nameLevels": [9, 14],
+				"attack": [9, 14, 18, 23, 28, 32, 37, 42, 67, 77, 86, 95, 106, 130, 150, 170]
+			}
+		},
+		{
+			"id": "vic",
+			"gameId": 35,
+			"faceId": 114,
+			"name": "Viktor",
+			"nameStringId": 75,
+			"portrait": "/data/suikoden/suikoden-1/portraits/035.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 26,
+				"power": 15,
+				"skill": 9,
+				"defense": 10,
+				"speed": 5,
+				"magic": 7,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 9,
+				"skill": 2,
+				"defense": 7,
+				"speed": 5,
+				"magic": 3,
+				"luck": 4
+			},
+			"hpGrowthType": 9,
+			"rawGrowthTypes": [9, 2, 7, 5, 3, 4, 6],
+			"weapon": {
+				"id": 5,
+				"range": "S",
+				"names": ["Taia Sword", "Shiko Sword", "Koten Sword"],
+				"nameLevels": [5, 12],
+				"attack": [7, 9, 11, 14, 22, 27, 34, 41, 49, 59, 70, 93, 105, 119, 138, 160]
+			}
+		},
+		{
+			"id": "wou",
+			"gameId": 37,
+			"faceId": 116,
+			"name": "Warren",
+			"nameStringId": 77,
+			"portrait": "/data/suikoden/suikoden-1/portraits/037.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 24,
+				"power": 17,
+				"skill": 16,
+				"defense": 16,
+				"speed": 12,
+				"magic": 10,
+				"luck": 11
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 4,
+				"defense": 5,
+				"speed": 3,
+				"magic": 2,
+				"luck": 3
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 4, 5, 3, 2, 3, 5],
+			"weapon": {
+				"id": 7,
+				"range": "M",
+				"names": ["Sleipnir", "Gungnir", "Odin"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		},
+		{
+			"id": "yam",
+			"gameId": 38,
+			"faceId": 117,
+			"name": "Yam Koo",
+			"nameStringId": 78,
+			"portrait": "/data/suikoden/suikoden-1/portraits/038.png",
+			"rune": null,
+			"baseLevel": 1,
+			"base": {
+				"hp": 20,
+				"power": 15,
+				"skill": 17,
+				"defense": 11,
+				"speed": 19,
+				"magic": 8,
+				"luck": 15
+			},
+			"growthTypes": {
+				"power": 5,
+				"skill": 6,
+				"defense": 3,
+				"speed": 6,
+				"magic": 2,
+				"luck": 4
+			},
+			"hpGrowthType": 5,
+			"rawGrowthTypes": [5, 6, 3, 6, 2, 4, 4],
+			"weapon": {
+				"id": 14,
+				"range": "M",
+				"names": ["Uranami Trident", "Seigetsu Trident", "Matsukaze Trident"],
+				"nameLevels": [5, 11],
+				"attack": [7, 11, 15, 19, 27, 33, 40, 47, 56, 66, 88, 97, 107, 119, 136, 150]
+			}
+		}
+	]
+}

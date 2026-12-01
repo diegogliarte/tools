@@ -1,0 +1,3 @@
+addressablestools==1.1.1
+Pillow==13.0.0
+UnityPy==1.25.4
